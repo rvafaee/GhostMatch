@@ -1,0 +1,69 @@
+{
+  "method": "GhostMatch (ghost inner product + facility location)",
+  "model": "microsoft/phi-2",
+  "results": [
+    {
+      "N": 8,
+      "k": 4,
+      "scoring_time_mean": 0.7308459043502807,
+      "scoring_time_std": 0.9714143427937324,
+      "selection_time_mean": 0.002513003349304199,
+      "selection_time_std": 0.006381962654544227,
+      "total_time_mean": 0.7333589076995849,
+      "peak_mem_mb": 18247.71484375
+    },
+    {
+      "N": 16,
+      "k": 8,
+      "scoring_time_mean": 0.7937143087387085,
+      "scoring_time_std": 0.0009861563815532475,
+      "selection_time_mean": 0.0005988597869873047,
+      "selection_time_std": 0.00017200957191125117,
+      "total_time_mean": 0.7943131685256958,
+      "peak_mem_mb": 29754.0390625
+    },
+    {
+      "N": 24,
+      "k": 12,
+      "scoring_time_mean": 1.2161969423294068,
+      "scoring_time_std": 0.0011320480748585528,
+      "selection_time_mean": 0.0006130695343017578,
+      "selection_time_std": 0.00023477643439966488,
+      "total_time_mean": 1.2168100118637086,
+      "peak_mem_mb": 41332.86328125
+    },
+    {
+      "N": 32,
+      "k": 16,
+      "scoring_time_mean": null,
+      "scoring_time_std": null,
+      "selection_time_mean": null,
+      "selection_time_std": null,
+      "total_time_mean": null,
+      "peak_mem_mb": null,
+      "oom": true
+    },
+    {
+      "N": 48,
+      "k": 24,
+      "scoring_time_mean": null,
+      "scoring_time_std": null,
+      "selection_time_mean": null,
+      "selection_time_std": null,
+      "total_time_mean": null,
+      "peak_mem_mb": null,
+      "oom": true
+    },
+    {
+      "N": 64,
+      "k": 32,
+      "scoring_time_mean": null,
+      "scoring_time_std": null,
+      "selection_time_mean": null,
+      "selection_time_std": null,
+      "total_time_mean": null,
+      "peak_mem_mb": null,
+      "oom": true
+    }
+  ]
+}

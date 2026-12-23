@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'moral_scenarios' validation examples.
+[INFO] total optimizer steps: 200 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] ZeroOrderScorer targeting parameter: base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight, shape (256, 128)
+[INFO] Starting ZeroOrder SFT for 200 steps (k=4, N=8, validation-free, noisy zeroth-order scoring).
+  [eval] step 0 | 'moral_scenarios' eval_ppl 10.5335 | test_ppl 11.1228 | test_acc 0.2000 (n=50)
+step 0/200 | loss 1.9634 | lr 3.33e-06 | 0.999s
+step 40/200 | loss 1.5003 | lr 1.64e-05 | 0.975s
+  [eval] step 40 | 'moral_scenarios' eval_ppl 10.3461 | test_ppl 10.9289 | test_acc 0.2000 (n=50)
+step 80/200 | loss 1.4587 | lr 1.23e-05 | 0.941s
+  [eval] step 80 | 'moral_scenarios' eval_ppl 9.9756 | test_ppl 10.5433 | test_acc 0.2000 (n=50)
+step 120/200 | loss 1.3265 | lr 8.14e-06 | 0.670s
+  [eval] step 120 | 'moral_scenarios' eval_ppl 9.5873 | test_ppl 10.1359 | test_acc 0.2000 (n=50)
+step 160/200 | loss 1.2216 | lr 4.02e-06 | 0.986s
+  [eval] step 160 | 'moral_scenarios' eval_ppl 9.3960 | test_ppl 9.9333 | test_acc 0.2000 (n=50)
+  [eval] step 200 | 'moral_scenarios' eval_ppl 9.3196 | test_ppl 9.8516 | test_acc 0.2000 (n=50)
+[INFO] Training completed.

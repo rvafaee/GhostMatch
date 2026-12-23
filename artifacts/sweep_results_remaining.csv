@@ -1,0 +1,10 @@
+method,subject,seed,final_eval_ppl,final_test_ppl,final_test_acc,result_json
+OPUS,us_foreign_policy,42,10.3013,8.4650,0.3200,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed42/OPUS_test_acc.json
+OPUS,us_foreign_policy,123,10.3494,8.5061,0.3200,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed123/OPUS_test_acc.json
+OPUS,us_foreign_policy,7,10.2135,8.3814,0.3200,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed7/OPUS_test_acc.json
+ZeroOrder,high_school_psychology,42,6.0966,7.1189,0.1800,results/ZeroOrder_high_school_psychology_bs4_frac2.0_lr2e-05_seed42/ZeroOrder_test_acc.json
+ZeroOrder,high_school_psychology,123,6.1444,7.1705,0.1800,results/ZeroOrder_high_school_psychology_bs4_frac2.0_lr2e-05_seed123/ZeroOrder_test_acc.json
+ZeroOrder,high_school_psychology,7,6.1236,7.1621,0.1800,results/ZeroOrder_high_school_psychology_bs4_frac2.0_lr2e-05_seed7/ZeroOrder_test_acc.json
+ZeroOrder,moral_scenarios,42,9.3196,9.8516,0.2000,results/ZeroOrder_moral_scenarios_bs4_frac2.0_lr2e-05_seed42/ZeroOrder_test_acc.json
+ZeroOrder,moral_scenarios,123,9.4156,9.9409,0.2000,results/ZeroOrder_moral_scenarios_bs4_frac2.0_lr2e-05_seed123/ZeroOrder_test_acc.json
+ZeroOrder,moral_scenarios,7,9.2176,9.7294,0.2000,results/ZeroOrder_moral_scenarios_bs4_frac2.0_lr2e-05_seed7/ZeroOrder_test_acc.json

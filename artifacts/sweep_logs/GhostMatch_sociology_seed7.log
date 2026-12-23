@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'sociology' validation examples.
+[INFO] total optimizer steps: 1000 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting GhostMatch SFT for 1000 steps (k=4, N=8, validation-free selection).
+  [eval] step 0 | 'sociology' eval_ppl 5.0968 | test_ppl 6.4758 | test_acc 0.1600 (n=50)
+step 0/1000 | loss 1.9395 | lr 6.67e-07 | 1.080s
+step 100/1000 | loss 1.5776 | lr 1.85e-05 | 1.007s
+step 200/1000 | loss 0.7493 | lr 1.65e-05 | 0.900s
+  [eval] step 200 | 'sociology' eval_ppl 4.8069 | test_ppl 5.5200 | test_acc 0.1400 (n=50)
+step 300/1000 | loss 1.6749 | lr 1.44e-05 | 0.997s
+step 400/1000 | loss 1.8458 | lr 1.24e-05 | 0.990s
+  [eval] step 400 | 'sociology' eval_ppl 4.8685 | test_ppl 5.3321 | test_acc 0.1400 (n=50)
+step 500/1000 | loss 1.1869 | lr 1.03e-05 | 0.994s
+step 600/1000 | loss 2.0642 | lr 8.23e-06 | 0.995s
+  [eval] step 600 | 'sociology' eval_ppl 4.9183 | test_ppl 5.3472 | test_acc 0.1400 (n=50)
+step 700/1000 | loss 1.2318 | lr 6.16e-06 | 0.999s
+step 800/1000 | loss 1.5191 | lr 4.10e-06 | 1.001s
+  [eval] step 800 | 'sociology' eval_ppl 5.0241 | test_ppl 5.4155 | test_acc 0.1800 (n=50)
+step 900/1000 | loss 0.6451 | lr 2.04e-06 | 0.703s
+  [eval] step 1000 | 'sociology' eval_ppl 5.0048 | test_ppl 5.4062 | test_acc 0.1800 (n=50)
+[INFO] Training completed.

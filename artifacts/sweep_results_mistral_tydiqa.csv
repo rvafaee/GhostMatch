@@ -1,0 +1,11 @@
+method,subject,seed,final_f1,result_json
+Regular,tydiqa_english,42,0.5074,results/Regular_tydiqa_english_bs4_frac2.0_lr2e-05_seed42/Regular_tydiqa_f1.json
+GREATS,tydiqa_english,42,0.6451,results/GREATS-second_order_tydiqa_english_bs4_frac2.0_lr2e-05_seed42/GREATS_tydiqa_f1.json
+GhostMatch,tydiqa_english,42,0.5908,results/GhostMatch_tydiqa_english_bs4_frac2.0_lr2e-05_seed42/GhostMatch_tydiqa_f1.json
+OPUS,tydiqa_english,42,0.5689,results/OPUS_tydiqa_english_bs4_frac2.0_lr2e-05_seed42/OPUS_tydiqa_f1.json
+ZeroOrder,tydiqa_english,42,0.5793,results/ZeroOrder_tydiqa_english_bs4_frac2.0_lr2e-05_seed42/ZeroOrder_tydiqa_f1.json
+Regular,tydiqa_english,123,0.5074,results/Regular_tydiqa_english_bs4_frac2.0_lr2e-05_seed123/Regular_tydiqa_f1.json
+GREATS,tydiqa_english,123,0.6518,results/GREATS-second_order_tydiqa_english_bs4_frac2.0_lr2e-05_seed123/GREATS_tydiqa_f1.json
+GhostMatch,tydiqa_english,123,0.6275,results/GhostMatch_tydiqa_english_bs4_frac2.0_lr2e-05_seed123/GhostMatch_tydiqa_f1.json
+OPUS,tydiqa_english,123,0.5745,results/OPUS_tydiqa_english_bs4_frac2.0_lr2e-05_seed123/OPUS_tydiqa_f1.json
+ZeroOrder,tydiqa_english,123,0.5897,results/ZeroOrder_tydiqa_english_bs4_frac2.0_lr2e-05_seed123/ZeroOrder_tydiqa_f1.json

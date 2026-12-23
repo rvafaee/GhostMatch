@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'us_foreign_policy' validation examples.
+[INFO] total optimizer steps: 1000 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting Regular SFT for 1000 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'us_foreign_policy' eval_ppl 11.0105 | test_ppl 9.2188 | test_acc 0.3000 (n=50)
+step 0/1000 | loss 2.0343 | lr 6.67e-07 | 0.669s
+step 100/1000 | loss 1.5440 | lr 1.85e-05 | 0.640s
+step 200/1000 | loss 1.3748 | lr 1.65e-05 | 0.638s
+  [eval] step 200 | 'us_foreign_policy' eval_ppl 9.4358 | test_ppl 7.3481 | test_acc 0.2800 (n=50)
+step 300/1000 | loss 1.3922 | lr 1.44e-05 | 0.639s
+step 400/1000 | loss 1.8299 | lr 1.24e-05 | 0.640s
+  [eval] step 400 | 'us_foreign_policy' eval_ppl 8.8437 | test_ppl 6.8470 | test_acc 0.2600 (n=50)
+step 500/1000 | loss 1.2251 | lr 1.03e-05 | 0.640s
+step 600/1000 | loss 2.0663 | lr 8.23e-06 | 0.639s
+  [eval] step 600 | 'us_foreign_policy' eval_ppl 8.7924 | test_ppl 6.9290 | test_acc 0.2600 (n=50)
+step 700/1000 | loss 1.3661 | lr 6.16e-06 | 0.642s
+step 800/1000 | loss 1.6461 | lr 4.10e-06 | 0.641s
+  [eval] step 800 | 'us_foreign_policy' eval_ppl 9.0465 | test_ppl 7.1942 | test_acc 0.2600 (n=50)
+step 900/1000 | loss 0.9094 | lr 2.04e-06 | 0.440s
+  [eval] step 1000 | 'us_foreign_policy' eval_ppl 9.0810 | test_ppl 7.2421 | test_acc 0.2600 (n=50)
+[INFO] Training completed.

@@ -1,0 +1,6 @@
+candidate_pool,subset_size,scoring_time_s,selection_time_s
+8,4,0.11314,0.00041
+16,8,0.2211,0.00044
+32,16,0.43532,0.00076
+64,32,0.93836,0.0016
+

@@ -1,0 +1,8 @@
+model,method,mean_step_time_s
+TinyLlama-1.1B,Regular,0.6412
+TinyLlama-1.1B,GREATS,1.1143
+TinyLlama-1.1B,GhostMatch,0.975
+Llama-2-7B,Regular,0.4569
+Llama-2-7B,GREATS,1.4948
+Llama-2-7B,GhostMatch,1.3692
+

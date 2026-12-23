@@ -1,0 +1,7 @@
+method,subject,seed,final_eval_ppl,final_test_ppl,final_test_acc,result_json
+OPUS,sociology,42,4.3312,4.9967,0.2000,results/OPUS_sociology_bs4_frac2.0_lr2e-05_seed42/OPUS_test_acc.json
+OPUS,sociology,123,4.3574,4.9901,0.2000,results/OPUS_sociology_bs4_frac2.0_lr2e-05_seed123/OPUS_test_acc.json
+OPUS,sociology,7,4.2752,4.9499,0.2000,results/OPUS_sociology_bs4_frac2.0_lr2e-05_seed7/OPUS_test_acc.json
+OPUS,us_foreign_policy,42,5.7749,5.2404,0.3000,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed42/OPUS_test_acc.json
+OPUS,us_foreign_policy,123,5.8259,5.2711,0.3000,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed123/OPUS_test_acc.json
+OPUS,us_foreign_policy,7,5.7602,5.2452,0.3000,results/OPUS_us_foreign_policy_bs4_frac2.0_lr2e-05_seed7/OPUS_test_acc.json

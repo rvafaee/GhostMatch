@@ -1,0 +1,11 @@
+method,subject,seed,final_rouge1,final_rouge2,final_rougeL,result_json
+Regular,alpaca_samsum,42,0.1765,0.0577,0.1336,results/Regular_alpaca_samsum_bs4_frac2.0_lr2e-05_seed42/Regular_samsum_rouge.json
+GREATS,alpaca_samsum,42,0.1317,0.0403,0.0992,results/GREATS-second_order_alpaca_samsum_bs4_frac2.0_lr2e-05_seed42/GREATS_samsum_rouge.json
+GhostMatch,alpaca_samsum,42,0.0944,0.0239,0.0702,results/GhostMatch_alpaca_samsum_bs4_frac2.0_lr2e-05_seed42/GhostMatch_samsum_rouge.json
+OPUS,alpaca_samsum,42,0.1502,0.0463,0.1138,results/OPUS_alpaca_samsum_bs4_frac2.0_lr2e-05_seed42/OPUS_samsum_rouge.json
+ZeroOrder,alpaca_samsum,42,0.0418,0.0118,0.0323,results/ZeroOrder_alpaca_samsum_bs4_frac2.0_lr2e-05_seed42/ZeroOrder_samsum_rouge.json
+Regular,alpaca_samsum,123,0.1715,0.0562,0.1306,results/Regular_alpaca_samsum_bs4_frac2.0_lr2e-05_seed123/Regular_samsum_rouge.json
+GREATS,alpaca_samsum,123,0.1331,0.0351,0.1011,results/GREATS-second_order_alpaca_samsum_bs4_frac2.0_lr2e-05_seed123/GREATS_samsum_rouge.json
+GhostMatch,alpaca_samsum,123,0.0860,0.0222,0.0658,results/GhostMatch_alpaca_samsum_bs4_frac2.0_lr2e-05_seed123/GhostMatch_samsum_rouge.json
+OPUS,alpaca_samsum,123,0.1621,0.0509,0.1224,results/OPUS_alpaca_samsum_bs4_frac2.0_lr2e-05_seed123/OPUS_samsum_rouge.json
+ZeroOrder,alpaca_samsum,123,0.0297,0.0066,0.0212,results/ZeroOrder_alpaca_samsum_bs4_frac2.0_lr2e-05_seed123/ZeroOrder_samsum_rouge.json

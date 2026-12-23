@@ -1,0 +1,23 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9139 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] total optimizer steps: 300 (1142/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 145.85it/s]
+trainable params: 109,051,904 || all params: 7,350,784,000 || trainable%: 1.4835
+[INFO] Starting GhostMatch SFT for 300 steps (k=4, N=8, validation-free selection).
+  [eval] step 0 | TyDiQA (english) F1 0.3372 (n=50)
+step 0/300 | loss 1.0557 | lr 2.22e-06 | 0.770s
+step 30/300 | loss 1.2634 | lr 1.85e-05 | 0.734s
+step 60/300 | loss 1.0832 | lr 1.64e-05 | 0.737s
+  [eval] step 60 | TyDiQA (english) F1 0.3439 (n=50)
+step 90/300 | loss 0.6457 | lr 1.44e-05 | 0.735s
+step 120/300 | loss 1.0627 | lr 1.23e-05 | 0.740s
+  [eval] step 120 | TyDiQA (english) F1 0.5167 (n=50)
+step 150/300 | loss 1.5577 | lr 1.02e-05 | 0.726s
+step 180/300 | loss 1.3326 | lr 8.18e-06 | 0.723s
+  [eval] step 180 | TyDiQA (english) F1 0.5954 (n=50)
+step 210/300 | loss 0.9872 | lr 6.12e-06 | 0.710s
+step 240/300 | loss 1.1734 | lr 4.05e-06 | 0.733s
+  [eval] step 240 | TyDiQA (english) F1 0.6137 (n=50)
+step 270/300 | loss 1.9211 | lr 1.99e-06 | 0.663s
+  [eval] step 300 | TyDiQA (english) F1 0.6275 (n=50)
+[INFO] Training completed.

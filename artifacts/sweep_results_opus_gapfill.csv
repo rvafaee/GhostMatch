@@ -1,0 +1,7 @@
+method,subject,seed,final_eval_ppl,final_test_ppl,final_test_acc,result_json
+OPUS,high_school_psychology,42,6.1173,7.0776,0.1800,results/OPUS_high_school_psychology_bs4_frac2.0_lr2e-05_seed42/OPUS_test_acc.json
+OPUS,high_school_psychology,123,6.0970,7.0718,0.1800,results/OPUS_high_school_psychology_bs4_frac2.0_lr2e-05_seed123/OPUS_test_acc.json
+OPUS,high_school_psychology,7,6.0844,7.0409,0.1600,results/OPUS_high_school_psychology_bs4_frac2.0_lr2e-05_seed7/OPUS_test_acc.json
+OPUS,moral_scenarios,42,9.3759,9.8870,0.2000,results/OPUS_moral_scenarios_bs4_frac2.0_lr2e-05_seed42/OPUS_test_acc.json
+OPUS,moral_scenarios,123,9.3636,9.8723,0.2000,results/OPUS_moral_scenarios_bs4_frac2.0_lr2e-05_seed123/OPUS_test_acc.json
+OPUS,moral_scenarios,7,9.2729,9.7781,0.2000,results/OPUS_moral_scenarios_bs4_frac2.0_lr2e-05_seed7/OPUS_test_acc.json

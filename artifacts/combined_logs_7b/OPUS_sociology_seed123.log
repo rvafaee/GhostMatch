@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9094 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'sociology' validation examples.
+[INFO] total optimizer steps: 500 (1136/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.13s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.42it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.30it/s]
+trainable params: 134,217,728 || all params: 6,872,633,344 || trainable%: 1.9529
+[INFO] OPUS proxy pool size: 5 (same MMLU dev pool as GREATS)
+[INFO] Starting OPUS SFT for 500 steps (k=4, N=8, validation-directed via MMLU proxy pool -- SGD preconditioner, exact Gram).
+  [eval] step 0 | 'sociology' eval_ppl 17.2727 | test_ppl 13.4351 | test_acc 0.4800 (n=50)
+step 0/500 | loss 1.6197 | lr 1.33e-06 | 1.523s
+step 50/500 | loss 1.0992 | lr 1.85e-05 | 1.637s
+step 100/500 | loss 1.8022 | lr 1.65e-05 | 1.844s
+  [eval] step 100 | 'sociology' eval_ppl 16.4098 | test_ppl 13.0443 | test_acc 0.5200 (n=50)
+step 150/500 | loss 1.9527 | lr 1.44e-05 | 1.539s
+step 200/500 | loss 1.8097 | lr 1.23e-05 | 1.635s
+  [eval] step 200 | 'sociology' eval_ppl 12.5474 | test_ppl 10.4675 | test_acc 0.6000 (n=50)
+step 250/500 | loss 1.7202 | lr 1.03e-05 | 1.399s
+step 300/500 | loss 1.8581 | lr 8.21e-06 | 1.564s
+  [eval] step 300 | 'sociology' eval_ppl 11.8897 | test_ppl 9.9234 | test_acc 0.6200 (n=50)
+step 350/500 | loss 1.7394 | lr 6.14e-06 | 1.533s
+step 400/500 | loss 1.3468 | lr 4.08e-06 | 1.503s
+  [eval] step 400 | 'sociology' eval_ppl 11.4398 | test_ppl 9.7088 | test_acc 0.6000 (n=50)
+step 450/500 | loss 1.6297 | lr 2.02e-06 | 1.554s
+  [eval] step 500 | 'sociology' eval_ppl 11.2837 | test_ppl 9.7921 | test_acc 0.6200 (n=50)
+[INFO] Training completed.

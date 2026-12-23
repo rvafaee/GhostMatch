@@ -1,0 +1,9 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:11<00:11, 11.32s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  5.12s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:12<00:00,  6.06s/it]
+[N=   8] naive full-gradient scoring 783.30ms (+/-603.94) | peak mem 11112.4 MB
+[N=  16] naive full-gradient scoring 950.49ms (+/-1.63) | peak mem 16232.4 MB
+[N=  24] naive full-gradient scoring 1452.05ms (+/-57.21) | peak mem 21352.5 MB
+[N=  32] naive full-gradient scoring 2407.89ms (+/-1022.84) | peak mem 26472.5 MB
+[N=  48] naive full-gradient scoring 2895.09ms (+/-84.14) | peak mem 36712.6 MB
+[N=  64] OOM -- naive gradient materialization exceeds GPU memory
+
+[done] Wrote naive_timing_v2.json

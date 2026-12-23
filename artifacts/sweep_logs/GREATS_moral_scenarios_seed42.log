@@ -1,0 +1,18 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 2353 instruction samples (from 2706 raw, percentage=0.01).
+[INFO] Built 5 MMLU 'moral_scenarios' validation examples.
+[INFO] total optimizer steps: 100 (294/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting GREATS SFT for 100 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'moral_scenarios' eval_ppl 10.5335 | test_ppl 11.1228 | test_acc 0.2000 (n=50)
+step 0/100 | loss 2.8832 | lr 6.67e-06 | 0.995s
+step 20/100 | loss 2.2492 | lr 1.63e-05 | 0.993s
+  [eval] step 20 | 'moral_scenarios' eval_ppl 10.4336 | test_ppl 11.0176 | test_acc 0.2000 (n=50)
+step 40/100 | loss 1.4605 | lr 1.22e-05 | 1.197s
+  [eval] step 40 | 'moral_scenarios' eval_ppl 10.3069 | test_ppl 10.8841 | test_acc 0.2000 (n=50)
+step 60/100 | loss 1.4633 | lr 8.04e-06 | 1.063s
+  [eval] step 60 | 'moral_scenarios' eval_ppl 10.1560 | test_ppl 10.7247 | test_acc 0.2000 (n=50)
+step 80/100 | loss 2.0095 | lr 3.92e-06 | 1.204s
+  [eval] step 80 | 'moral_scenarios' eval_ppl 10.0329 | test_ppl 10.5951 | test_acc 0.2000 (n=50)
+  [eval] step 100 | 'moral_scenarios' eval_ppl 9.9954 | test_ppl 10.5557 | test_acc 0.2000 (n=50)
+[INFO] Training completed.

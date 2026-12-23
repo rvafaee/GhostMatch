@@ -1,0 +1,158 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'us_foreign_policy' validation examples.
+[INFO] total optimizer steps: 3000 (1463/epoch x 3 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting GREATS SFT for 3000 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'us_foreign_policy' eval_ppl 11.0105 | test_ppl 9.2188 | test_acc 0.3000 (n=50)
+step 0/3000 | loss 1.5971 | lr 2.22e-07 | 1.269s
+  [eval] step 25 | 'us_foreign_policy' eval_ppl 11.0036 | test_ppl 9.2115 | test_acc 0.3000 (n=50)
+  [eval] step 50 | 'us_foreign_policy' eval_ppl 10.9732 | test_ppl 9.1798 | test_acc 0.3000 (n=50)
+  [eval] step 75 | 'us_foreign_policy' eval_ppl 10.8666 | test_ppl 9.0662 | test_acc 0.3200 (n=50)
+step 100/3000 | loss 1.9705 | lr 1.99e-05 | 1.048s
+  [eval] step 100 | 'us_foreign_policy' eval_ppl 10.5864 | test_ppl 8.7648 | test_acc 0.3200 (n=50)
+  [eval] step 125 | 'us_foreign_policy' eval_ppl 10.0654 | test_ppl 8.1959 | test_acc 0.3200 (n=50)
+  [eval] step 150 | 'us_foreign_policy' eval_ppl 9.5676 | test_ppl 7.6817 | test_acc 0.3200 (n=50)
+  [eval] step 175 | 'us_foreign_policy' eval_ppl 9.0308 | test_ppl 7.1604 | test_acc 0.3200 (n=50)
+step 200/3000 | loss 1.6001 | lr 1.92e-05 | 1.201s
+  [eval] step 200 | 'us_foreign_policy' eval_ppl 8.5968 | test_ppl 6.7823 | test_acc 0.3000 (n=50)
+  [eval] step 225 | 'us_foreign_policy' eval_ppl 8.0936 | test_ppl 6.3933 | test_acc 0.2600 (n=50)
+  [eval] step 250 | 'us_foreign_policy' eval_ppl 7.6443 | test_ppl 6.0780 | test_acc 0.2600 (n=50)
+  [eval] step 275 | 'us_foreign_policy' eval_ppl 7.2347 | test_ppl 5.8414 | test_acc 0.2400 (n=50)
+step 300/3000 | loss 2.1591 | lr 1.85e-05 | 1.009s
+  [eval] step 300 | 'us_foreign_policy' eval_ppl 6.9971 | test_ppl 5.7011 | test_acc 0.2400 (n=50)
+  [eval] step 325 | 'us_foreign_policy' eval_ppl 6.7469 | test_ppl 5.5507 | test_acc 0.2600 (n=50)
+  [eval] step 350 | 'us_foreign_policy' eval_ppl 6.5896 | test_ppl 5.4603 | test_acc 0.2600 (n=50)
+  [eval] step 375 | 'us_foreign_policy' eval_ppl 6.4204 | test_ppl 5.3689 | test_acc 0.2600 (n=50)
+step 400/3000 | loss 1.1170 | lr 1.79e-05 | 1.204s
+  [eval] step 400 | 'us_foreign_policy' eval_ppl 6.3375 | test_ppl 5.3100 | test_acc 0.2800 (n=50)
+  [eval] step 425 | 'us_foreign_policy' eval_ppl 6.2157 | test_ppl 5.2539 | test_acc 0.2800 (n=50)
+  [eval] step 450 | 'us_foreign_policy' eval_ppl 6.1352 | test_ppl 5.2295 | test_acc 0.2800 (n=50)
+  [eval] step 475 | 'us_foreign_policy' eval_ppl 6.1050 | test_ppl 5.2133 | test_acc 0.2800 (n=50)
+step 500/3000 | loss 1.2546 | lr 1.72e-05 | 1.197s
+  [eval] step 500 | 'us_foreign_policy' eval_ppl 6.0622 | test_ppl 5.2082 | test_acc 0.2800 (n=50)
+  [eval] step 525 | 'us_foreign_policy' eval_ppl 5.9618 | test_ppl 5.1775 | test_acc 0.2800 (n=50)
+  [eval] step 550 | 'us_foreign_policy' eval_ppl 5.9004 | test_ppl 5.1466 | test_acc 0.2800 (n=50)
+  [eval] step 575 | 'us_foreign_policy' eval_ppl 5.9449 | test_ppl 5.1245 | test_acc 0.2800 (n=50)
+step 600/3000 | loss 2.2742 | lr 1.65e-05 | 1.114s
+  [eval] step 600 | 'us_foreign_policy' eval_ppl 5.8593 | test_ppl 5.0926 | test_acc 0.2800 (n=50)
+  [eval] step 625 | 'us_foreign_policy' eval_ppl 5.8221 | test_ppl 5.0750 | test_acc 0.2800 (n=50)
+  [eval] step 650 | 'us_foreign_policy' eval_ppl 5.7847 | test_ppl 5.0625 | test_acc 0.2800 (n=50)
+  [eval] step 675 | 'us_foreign_policy' eval_ppl 5.6622 | test_ppl 5.0171 | test_acc 0.3000 (n=50)
+step 700/3000 | loss 1.0705 | lr 1.58e-05 | 1.201s
+  [eval] step 700 | 'us_foreign_policy' eval_ppl 5.6976 | test_ppl 5.0300 | test_acc 0.2800 (n=50)
+  [eval] step 725 | 'us_foreign_policy' eval_ppl 5.6495 | test_ppl 5.0203 | test_acc 0.3000 (n=50)
+  [eval] step 750 | 'us_foreign_policy' eval_ppl 5.6343 | test_ppl 5.0146 | test_acc 0.3000 (n=50)
+  [eval] step 775 | 'us_foreign_policy' eval_ppl 5.5879 | test_ppl 4.9962 | test_acc 0.3000 (n=50)
+step 800/3000 | loss 1.5840 | lr 1.51e-05 | 1.200s
+  [eval] step 800 | 'us_foreign_policy' eval_ppl 5.5713 | test_ppl 4.9832 | test_acc 0.3200 (n=50)
+  [eval] step 825 | 'us_foreign_policy' eval_ppl 5.5387 | test_ppl 4.9587 | test_acc 0.3200 (n=50)
+  [eval] step 850 | 'us_foreign_policy' eval_ppl 5.5202 | test_ppl 4.9533 | test_acc 0.3200 (n=50)
+  [eval] step 875 | 'us_foreign_policy' eval_ppl 5.4507 | test_ppl 4.9252 | test_acc 0.3200 (n=50)
+step 900/3000 | loss 1.2683 | lr 1.44e-05 | 1.099s
+  [eval] step 900 | 'us_foreign_policy' eval_ppl 5.3708 | test_ppl 4.8930 | test_acc 0.3200 (n=50)
+  [eval] step 925 | 'us_foreign_policy' eval_ppl 5.3254 | test_ppl 4.8836 | test_acc 0.3200 (n=50)
+  [eval] step 950 | 'us_foreign_policy' eval_ppl 5.2823 | test_ppl 4.8696 | test_acc 0.3200 (n=50)
+  [eval] step 975 | 'us_foreign_policy' eval_ppl 5.2636 | test_ppl 4.8655 | test_acc 0.3000 (n=50)
+step 1000/3000 | loss 1.0007 | lr 1.37e-05 | 1.195s
+  [eval] step 1000 | 'us_foreign_policy' eval_ppl 5.2493 | test_ppl 4.8652 | test_acc 0.3000 (n=50)
+  [eval] step 1025 | 'us_foreign_policy' eval_ppl 5.2277 | test_ppl 4.8602 | test_acc 0.3000 (n=50)
+  [eval] step 1050 | 'us_foreign_policy' eval_ppl 5.1874 | test_ppl 4.8465 | test_acc 0.3000 (n=50)
+  [eval] step 1075 | 'us_foreign_policy' eval_ppl 5.1695 | test_ppl 4.8386 | test_acc 0.3000 (n=50)
+step 1100/3000 | loss 1.6574 | lr 1.31e-05 | 1.196s
+  [eval] step 1100 | 'us_foreign_policy' eval_ppl 5.1203 | test_ppl 4.8135 | test_acc 0.3000 (n=50)
+  [eval] step 1125 | 'us_foreign_policy' eval_ppl 5.1079 | test_ppl 4.8035 | test_acc 0.3000 (n=50)
+  [eval] step 1150 | 'us_foreign_policy' eval_ppl 5.0792 | test_ppl 4.7914 | test_acc 0.3000 (n=50)
+  [eval] step 1175 | 'us_foreign_policy' eval_ppl 5.0615 | test_ppl 4.7870 | test_acc 0.3400 (n=50)
+step 1200/3000 | loss 1.3677 | lr 1.24e-05 | 1.198s
+  [eval] step 1200 | 'us_foreign_policy' eval_ppl 5.0437 | test_ppl 4.7782 | test_acc 0.3400 (n=50)
+  [eval] step 1225 | 'us_foreign_policy' eval_ppl 5.0146 | test_ppl 4.7685 | test_acc 0.3400 (n=50)
+  [eval] step 1250 | 'us_foreign_policy' eval_ppl 5.0107 | test_ppl 4.7676 | test_acc 0.3600 (n=50)
+  [eval] step 1275 | 'us_foreign_policy' eval_ppl 5.0123 | test_ppl 4.7693 | test_acc 0.3600 (n=50)
+step 1300/3000 | loss 1.8595 | lr 1.17e-05 | 1.123s
+  [eval] step 1300 | 'us_foreign_policy' eval_ppl 5.0175 | test_ppl 4.7732 | test_acc 0.3600 (n=50)
+  [eval] step 1325 | 'us_foreign_policy' eval_ppl 4.9947 | test_ppl 4.7632 | test_acc 0.3600 (n=50)
+  [eval] step 1350 | 'us_foreign_policy' eval_ppl 4.9731 | test_ppl 4.7488 | test_acc 0.3400 (n=50)
+  [eval] step 1375 | 'us_foreign_policy' eval_ppl 4.9368 | test_ppl 4.7341 | test_acc 0.3400 (n=50)
+step 1400/3000 | loss 1.0282 | lr 1.10e-05 | 1.196s
+  [eval] step 1400 | 'us_foreign_policy' eval_ppl 4.9127 | test_ppl 4.7203 | test_acc 0.3400 (n=50)
+  [eval] step 1425 | 'us_foreign_policy' eval_ppl 4.8768 | test_ppl 4.7012 | test_acc 0.3400 (n=50)
+  [eval] step 1450 | 'us_foreign_policy' eval_ppl 4.8529 | test_ppl 4.6870 | test_acc 0.3400 (n=50)
+  [eval] step 1475 | 'us_foreign_policy' eval_ppl 4.8307 | test_ppl 4.6745 | test_acc 0.3400 (n=50)
+step 1500/3000 | loss 0.9365 | lr 1.03e-05 | 1.028s
+  [eval] step 1500 | 'us_foreign_policy' eval_ppl 4.8133 | test_ppl 4.6690 | test_acc 0.3400 (n=50)
+  [eval] step 1525 | 'us_foreign_policy' eval_ppl 4.7995 | test_ppl 4.6656 | test_acc 0.3400 (n=50)
+  [eval] step 1550 | 'us_foreign_policy' eval_ppl 4.7787 | test_ppl 4.6560 | test_acc 0.3400 (n=50)
+  [eval] step 1575 | 'us_foreign_policy' eval_ppl 4.7616 | test_ppl 4.6402 | test_acc 0.3400 (n=50)
+step 1600/3000 | loss 1.9180 | lr 9.62e-06 | 1.196s
+  [eval] step 1600 | 'us_foreign_policy' eval_ppl 4.7650 | test_ppl 4.6392 | test_acc 0.3400 (n=50)
+  [eval] step 1625 | 'us_foreign_policy' eval_ppl 4.7455 | test_ppl 4.6268 | test_acc 0.3400 (n=50)
+  [eval] step 1650 | 'us_foreign_policy' eval_ppl 4.7237 | test_ppl 4.6128 | test_acc 0.3400 (n=50)
+  [eval] step 1675 | 'us_foreign_policy' eval_ppl 4.7014 | test_ppl 4.6001 | test_acc 0.3400 (n=50)
+step 1700/3000 | loss 1.6235 | lr 8.93e-06 | 1.193s
+  [eval] step 1700 | 'us_foreign_policy' eval_ppl 4.6934 | test_ppl 4.5937 | test_acc 0.3400 (n=50)
+  [eval] step 1725 | 'us_foreign_policy' eval_ppl 4.6929 | test_ppl 4.5956 | test_acc 0.3400 (n=50)
+  [eval] step 1750 | 'us_foreign_policy' eval_ppl 4.6829 | test_ppl 4.5910 | test_acc 0.3400 (n=50)
+  [eval] step 1775 | 'us_foreign_policy' eval_ppl 4.6622 | test_ppl 4.5821 | test_acc 0.3400 (n=50)
+step 1800/3000 | loss 1.4969 | lr 8.24e-06 | 0.685s
+  [eval] step 1800 | 'us_foreign_policy' eval_ppl 4.6651 | test_ppl 4.5854 | test_acc 0.3400 (n=50)
+  [eval] step 1825 | 'us_foreign_policy' eval_ppl 4.6423 | test_ppl 4.5725 | test_acc 0.3400 (n=50)
+  [eval] step 1850 | 'us_foreign_policy' eval_ppl 4.6285 | test_ppl 4.5650 | test_acc 0.3400 (n=50)
+  [eval] step 1875 | 'us_foreign_policy' eval_ppl 4.6117 | test_ppl 4.5587 | test_acc 0.3400 (n=50)
+step 1900/3000 | loss 1.9673 | lr 7.55e-06 | 1.195s
+  [eval] step 1900 | 'us_foreign_policy' eval_ppl 4.6060 | test_ppl 4.5593 | test_acc 0.3400 (n=50)
+  [eval] step 1925 | 'us_foreign_policy' eval_ppl 4.6087 | test_ppl 4.5647 | test_acc 0.3400 (n=50)
+  [eval] step 1950 | 'us_foreign_policy' eval_ppl 4.6008 | test_ppl 4.5621 | test_acc 0.3400 (n=50)
+  [eval] step 1975 | 'us_foreign_policy' eval_ppl 4.5942 | test_ppl 4.5584 | test_acc 0.3400 (n=50)
+step 2000/3000 | loss 1.1688 | lr 6.87e-06 | 1.200s
+  [eval] step 2000 | 'us_foreign_policy' eval_ppl 4.5922 | test_ppl 4.5588 | test_acc 0.3400 (n=50)
+  [eval] step 2025 | 'us_foreign_policy' eval_ppl 4.5897 | test_ppl 4.5579 | test_acc 0.3400 (n=50)
+  [eval] step 2050 | 'us_foreign_policy' eval_ppl 4.5777 | test_ppl 4.5510 | test_acc 0.3400 (n=50)
+  [eval] step 2075 | 'us_foreign_policy' eval_ppl 4.5676 | test_ppl 4.5459 | test_acc 0.3400 (n=50)
+step 2100/3000 | loss 1.9451 | lr 6.18e-06 | 0.866s
+  [eval] step 2100 | 'us_foreign_policy' eval_ppl 4.5638 | test_ppl 4.5412 | test_acc 0.3400 (n=50)
+  [eval] step 2125 | 'us_foreign_policy' eval_ppl 4.5522 | test_ppl 4.5347 | test_acc 0.3400 (n=50)
+  [eval] step 2150 | 'us_foreign_policy' eval_ppl 4.5451 | test_ppl 4.5311 | test_acc 0.3400 (n=50)
+  [eval] step 2175 | 'us_foreign_policy' eval_ppl 4.5412 | test_ppl 4.5266 | test_acc 0.3400 (n=50)
+step 2200/3000 | loss 1.5070 | lr 5.49e-06 | 1.203s
+  [eval] step 2200 | 'us_foreign_policy' eval_ppl 4.5361 | test_ppl 4.5234 | test_acc 0.3400 (n=50)
+  [eval] step 2225 | 'us_foreign_policy' eval_ppl 4.5222 | test_ppl 4.5129 | test_acc 0.3400 (n=50)
+  [eval] step 2250 | 'us_foreign_policy' eval_ppl 4.5120 | test_ppl 4.5059 | test_acc 0.3400 (n=50)
+  [eval] step 2275 | 'us_foreign_policy' eval_ppl 4.4942 | test_ppl 4.4944 | test_acc 0.3400 (n=50)
+step 2300/3000 | loss 1.5383 | lr 4.80e-06 | 1.198s
+  [eval] step 2300 | 'us_foreign_policy' eval_ppl 4.4831 | test_ppl 4.4903 | test_acc 0.3400 (n=50)
+  [eval] step 2325 | 'us_foreign_policy' eval_ppl 4.4761 | test_ppl 4.4869 | test_acc 0.3400 (n=50)
+  [eval] step 2350 | 'us_foreign_policy' eval_ppl 4.4726 | test_ppl 4.4865 | test_acc 0.3400 (n=50)
+  [eval] step 2375 | 'us_foreign_policy' eval_ppl 4.4673 | test_ppl 4.4826 | test_acc 0.3400 (n=50)
+step 2400/3000 | loss 1.2659 | lr 4.12e-06 | 1.147s
+  [eval] step 2400 | 'us_foreign_policy' eval_ppl 4.4544 | test_ppl 4.4740 | test_acc 0.3400 (n=50)
+  [eval] step 2425 | 'us_foreign_policy' eval_ppl 4.4490 | test_ppl 4.4723 | test_acc 0.3400 (n=50)
+  [eval] step 2450 | 'us_foreign_policy' eval_ppl 4.4411 | test_ppl 4.4667 | test_acc 0.3400 (n=50)
+  [eval] step 2475 | 'us_foreign_policy' eval_ppl 4.4338 | test_ppl 4.4649 | test_acc 0.3400 (n=50)
+step 2500/3000 | loss 1.5159 | lr 3.43e-06 | 1.050s
+  [eval] step 2500 | 'us_foreign_policy' eval_ppl 4.4298 | test_ppl 4.4622 | test_acc 0.3400 (n=50)
+  [eval] step 2525 | 'us_foreign_policy' eval_ppl 4.4291 | test_ppl 4.4633 | test_acc 0.3400 (n=50)
+  [eval] step 2550 | 'us_foreign_policy' eval_ppl 4.4238 | test_ppl 4.4616 | test_acc 0.3400 (n=50)
+  [eval] step 2575 | 'us_foreign_policy' eval_ppl 4.4180 | test_ppl 4.4605 | test_acc 0.3400 (n=50)
+step 2600/3000 | loss 1.4581 | lr 2.74e-06 | 1.197s
+  [eval] step 2600 | 'us_foreign_policy' eval_ppl 4.4118 | test_ppl 4.4581 | test_acc 0.3400 (n=50)
+  [eval] step 2625 | 'us_foreign_policy' eval_ppl 4.4045 | test_ppl 4.4540 | test_acc 0.3400 (n=50)
+  [eval] step 2650 | 'us_foreign_policy' eval_ppl 4.4030 | test_ppl 4.4523 | test_acc 0.3400 (n=50)
+  [eval] step 2675 | 'us_foreign_policy' eval_ppl 4.3989 | test_ppl 4.4503 | test_acc 0.3400 (n=50)
+step 2700/3000 | loss 2.3281 | lr 2.05e-06 | 0.949s
+  [eval] step 2700 | 'us_foreign_policy' eval_ppl 4.3936 | test_ppl 4.4479 | test_acc 0.3400 (n=50)
+  [eval] step 2725 | 'us_foreign_policy' eval_ppl 4.3878 | test_ppl 4.4434 | test_acc 0.3400 (n=50)
+  [eval] step 2750 | 'us_foreign_policy' eval_ppl 4.3825 | test_ppl 4.4400 | test_acc 0.3400 (n=50)
+  [eval] step 2775 | 'us_foreign_policy' eval_ppl 4.3810 | test_ppl 4.4391 | test_acc 0.3400 (n=50)
+step 2800/3000 | loss 1.1466 | lr 1.37e-06 | 1.192s
+  [eval] step 2800 | 'us_foreign_policy' eval_ppl 4.3791 | test_ppl 4.4377 | test_acc 0.3400 (n=50)
+  [eval] step 2825 | 'us_foreign_policy' eval_ppl 4.3766 | test_ppl 4.4365 | test_acc 0.3400 (n=50)
+  [eval] step 2850 | 'us_foreign_policy' eval_ppl 4.3756 | test_ppl 4.4366 | test_acc 0.3400 (n=50)
+  [eval] step 2875 | 'us_foreign_policy' eval_ppl 4.3756 | test_ppl 4.4365 | test_acc 0.3400 (n=50)
+step 2900/3000 | loss 1.6573 | lr 6.80e-07 | 0.862s
+  [eval] step 2900 | 'us_foreign_policy' eval_ppl 4.3759 | test_ppl 4.4371 | test_acc 0.3400 (n=50)
+  [eval] step 2925 | 'us_foreign_policy' eval_ppl 4.3755 | test_ppl 4.4374 | test_acc 0.3400 (n=50)
+  [eval] step 2950 | 'us_foreign_policy' eval_ppl 4.3750 | test_ppl 4.4372 | test_acc 0.3400 (n=50)
+  [eval] step 2975 | 'us_foreign_policy' eval_ppl 4.3749 | test_ppl 4.4373 | test_acc 0.3400 (n=50)
+  [eval] step 3000 | 'us_foreign_policy' eval_ppl 4.3748 | test_ppl 4.4372 | test_acc 0.3400 (n=50)
+[INFO] Training completed.

@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying GhostMatch paper."
+title: "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching"
+type: software
+license: MIT
+authors:
+  - family-names: Vafaee
+    given-names: Reza
+    affiliation: Boston College
+  - family-names: Khan
+    given-names: Usman A.
+    affiliation: Boston College
+version: 0.1.0
+preferred-citation:
+  type: article
+  year: 2026
+  journal: "arXiv preprint arXiv:2612.35943"
+  url: "https://arxiv.org/abs/2612.35943"
+  title: "GhostMatch: Validation-Free Online Batch Selection for LLM Training via Submodular Gradient Matching"
+  authors:
+    - family-names: Vafaee
+      given-names: Reza
+      affiliation: Boston College
+    - family-names: Khan
+      given-names: Usman A.
+      affiliation: Boston College

@@ -1,0 +1,24 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'us_foreign_policy' validation examples.
+[INFO] total optimizer steps: 1000 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] ZeroOrderScorer targeting parameter: base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight, shape (256, 128)
+[INFO] Starting ZeroOrder SFT for 1000 steps (k=4, N=8, validation-free, noisy zeroth-order scoring).
+  [eval] step 0 | 'us_foreign_policy' eval_ppl 11.0105 | test_ppl 9.2188 | test_acc 0.3000 (n=50)
+step 0/1000 | loss 1.9634 | lr 6.67e-07 | 1.013s
+step 100/1000 | loss 2.1031 | lr 1.85e-05 | 0.589s
+step 200/1000 | loss 1.7629 | lr 1.65e-05 | 0.895s
+  [eval] step 200 | 'us_foreign_policy' eval_ppl 10.0360 | test_ppl 7.8551 | test_acc 0.2400 (n=50)
+step 300/1000 | loss 1.1954 | lr 1.44e-05 | 0.980s
+step 400/1000 | loss 0.7265 | lr 1.24e-05 | 0.924s
+  [eval] step 400 | 'us_foreign_policy' eval_ppl 9.4896 | test_ppl 7.1674 | test_acc 0.2800 (n=50)
+step 500/1000 | loss 1.3204 | lr 1.03e-05 | 0.977s
+step 600/1000 | loss 1.1551 | lr 8.23e-06 | 0.829s
+  [eval] step 600 | 'us_foreign_policy' eval_ppl 8.8674 | test_ppl 6.6257 | test_acc 0.2600 (n=50)
+step 700/1000 | loss 2.2494 | lr 6.16e-06 | 0.841s
+step 800/1000 | loss 0.5947 | lr 4.10e-06 | 0.915s
+  [eval] step 800 | 'us_foreign_policy' eval_ppl 8.8679 | test_ppl 6.6558 | test_acc 0.2800 (n=50)
+step 900/1000 | loss 2.4516 | lr 2.04e-06 | 0.872s
+  [eval] step 1000 | 'us_foreign_policy' eval_ppl 8.8849 | test_ppl 6.6801 | test_acc 0.2800 (n=50)
+[INFO] Training completed.

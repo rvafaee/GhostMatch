@@ -1,0 +1,9 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:08<00:08,  8.39s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  3.98s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:09<00:00,  4.65s/it]
+[N=   8, k=  4] scoring 730.85ms (+/-971.41) | selection 2.51ms (+/-6.38) | peak mem 18247.7 MB
+[N=  16, k=  8] scoring 793.71ms (+/-0.99) | selection 0.60ms (+/-0.17) | peak mem 29754.0 MB
+[N=  24, k= 12] scoring 1216.20ms (+/-1.13) | selection 0.61ms (+/-0.23) | peak mem 41332.9 MB
+[N=  32, k= 16] OOM -- ghost scoring exceeds GPU memory
+[N=  48, k= 24] OOM -- ghost scoring exceeds GPU memory
+[N=  64, k= 32] OOM -- ghost scoring exceeds GPU memory
+
+[done] Wrote ghost_timing_r512.json

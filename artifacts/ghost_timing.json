@@ -1,0 +1,33 @@
+{
+  "method": "GhostMatch (ghost inner product + facility location)",
+  "model": "microsoft/phi-2",
+  "results": [
+    {
+      "N": 8,
+      "k": 4,
+      "scoring_time_mean": 0.2932380437850952,
+      "scoring_time_std": 0.040919380935095756,
+      "selection_time_mean": 0.000498819351196289,
+      "selection_time_std": 0.00010046811820149582,
+      "total_time_mean": 0.2937368631362915
+    },
+    {
+      "N": 16,
+      "k": 8,
+      "scoring_time_mean": 0.5839519023895263,
+      "scoring_time_std": 0.00039591705972739455,
+      "selection_time_mean": 0.0004148960113525391,
+      "selection_time_std": 9.61453065736593e-05,
+      "total_time_mean": 0.5843667984008789
+    },
+    {
+      "N": 24,
+      "k": 12,
+      "scoring_time_mean": 0.8979735374450684,
+      "scoring_time_std": 0.0006394348155085024,
+      "selection_time_mean": 0.0005423784255981446,
+      "selection_time_std": 6.531559108496901e-05,
+      "total_time_mean": 0.8985159158706665
+    }
+  ]
+}

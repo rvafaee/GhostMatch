@@ -1,0 +1,24 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'us_foreign_policy' validation examples.
+[INFO] total optimizer steps: 1000 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] OPUS proxy pool size: 5 (same MMLU dev pool as GREATS)
+[INFO] Starting OPUS SFT for 1000 steps (k=4, N=8, validation-directed via MMLU proxy pool -- SGD preconditioner, exact Gram).
+  [eval] step 0 | 'us_foreign_policy' eval_ppl 11.0105 | test_ppl 9.2188 | test_acc 0.3000 (n=50)
+step 0/1000 | loss 1.8554 | lr 6.67e-07 | 1.463s
+step 100/1000 | loss 1.3994 | lr 1.85e-05 | 1.432s
+step 200/1000 | loss 1.4140 | lr 1.65e-05 | 1.333s
+  [eval] step 200 | 'us_foreign_policy' eval_ppl 8.8227 | test_ppl 7.0286 | test_acc 0.3200 (n=50)
+step 300/1000 | loss 1.3256 | lr 1.44e-05 | 1.435s
+step 400/1000 | loss 1.7677 | lr 1.24e-05 | 1.434s
+  [eval] step 400 | 'us_foreign_policy' eval_ppl 6.4336 | test_ppl 5.4869 | test_acc 0.2800 (n=50)
+step 500/1000 | loss 1.2105 | lr 1.03e-05 | 1.437s
+step 600/1000 | loss 1.6068 | lr 8.23e-06 | 1.197s
+  [eval] step 600 | 'us_foreign_policy' eval_ppl 5.8623 | test_ppl 5.2624 | test_acc 0.2800 (n=50)
+step 700/1000 | loss 1.4242 | lr 6.16e-06 | 1.441s
+step 800/1000 | loss 1.6514 | lr 4.10e-06 | 1.440s
+  [eval] step 800 | 'us_foreign_policy' eval_ppl 5.7975 | test_ppl 5.2580 | test_acc 0.3000 (n=50)
+step 900/1000 | loss 0.6285 | lr 2.04e-06 | 0.993s
+  [eval] step 1000 | 'us_foreign_policy' eval_ppl 5.7602 | test_ppl 5.2452 | test_acc 0.3000 (n=50)
+[INFO] Training completed.

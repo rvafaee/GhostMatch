@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 2598 Alpaca instruction samples (from 52002 raw, percentage=0.05).
+[INFO] total optimizer steps: 300 (324/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 280.03it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 109,051,904 || all params: 8,139,313,152 || trainable%: 1.3398
+[INFO] ZeroOrderScorer targeting parameter: base_model.model.model.layers.31.self_attn.v_proj.lora_B.default.weight, shape (1024, 128)
+[INFO] Starting ZeroOrder SFT for 300 steps (k=4, N=8, validation-free, noisy zeroth-order scoring).
+  [eval] step 0 | SamSum ROUGE-1 0.0072 | ROUGE-2 0.0026 | ROUGE-L 0.0050 (n=50)
+step 0/300 | loss 2.4955 | lr 2.22e-06 | 0.486s
+step 30/300 | loss 2.1950 | lr 1.85e-05 | 0.635s
+step 60/300 | loss 2.1108 | lr 1.64e-05 | 0.550s
+  [eval] step 60 | SamSum ROUGE-1 0.0072 | ROUGE-2 0.0026 | ROUGE-L 0.0050 (n=50)
+step 90/300 | loss 1.2565 | lr 1.44e-05 | 0.527s
+step 120/300 | loss 1.0481 | lr 1.23e-05 | 0.466s
+  [eval] step 120 | SamSum ROUGE-1 0.0107 | ROUGE-2 0.0022 | ROUGE-L 0.0087 (n=50)
+step 150/300 | loss 1.0065 | lr 1.02e-05 | 0.377s
+step 180/300 | loss 0.7141 | lr 8.18e-06 | 0.555s
+  [eval] step 180 | SamSum ROUGE-1 0.0139 | ROUGE-2 0.0018 | ROUGE-L 0.0112 (n=50)
+step 210/300 | loss 1.3045 | lr 6.12e-06 | 0.446s
+step 240/300 | loss 1.0928 | lr 4.05e-06 | 0.446s
+  [eval] step 240 | SamSum ROUGE-1 0.0141 | ROUGE-2 0.0018 | ROUGE-L 0.0113 (n=50)
+step 270/300 | loss 1.5674 | lr 1.99e-06 | 0.468s
+  [eval] step 300 | SamSum ROUGE-1 0.0297 | ROUGE-2 0.0066 | ROUGE-L 0.0212 (n=50)
+[INFO] Training completed.

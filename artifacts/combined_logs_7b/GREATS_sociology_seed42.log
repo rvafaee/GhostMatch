@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9094 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'sociology' validation examples.
+[INFO] total optimizer steps: 500 (1136/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.47s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.11it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.02it/s]
+trainable params: 134,217,728 || all params: 6,872,633,344 || trainable%: 1.9529
+[INFO] Starting GREATS SFT for 500 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'sociology' eval_ppl 17.2776 | test_ppl 13.5722 | test_acc 0.4800 (n=50)
+step 0/500 | loss 2.6615 | lr 1.33e-06 | 2.993s
+step 50/500 | loss 6.7044 | lr 1.85e-05 | 1.913s
+step 100/500 | loss 4.5882 | lr 1.65e-05 | 1.747s
+  [eval] step 100 | 'sociology' eval_ppl 16.1346 | test_ppl 12.7410 | test_acc 0.5400 (n=50)
+step 150/500 | loss 2.6163 | lr 1.44e-05 | 1.925s
+step 200/500 | loss 2.5226 | lr 1.23e-05 | 0.464s
+  [eval] step 200 | 'sociology' eval_ppl 12.8599 | test_ppl 10.8718 | test_acc 0.5600 (n=50)
+step 250/500 | loss 2.0459 | lr 1.03e-05 | 0.441s
+step 300/500 | loss 2.5128 | lr 8.21e-06 | 0.440s
+  [eval] step 300 | 'sociology' eval_ppl 11.5887 | test_ppl 10.2872 | test_acc 0.6400 (n=50)
+step 350/500 | loss 1.3034 | lr 6.14e-06 | 0.471s
+step 400/500 | loss 1.5872 | lr 4.08e-06 | 0.473s
+  [eval] step 400 | 'sociology' eval_ppl 11.2407 | test_ppl 10.0543 | test_acc 0.6400 (n=50)
+step 450/500 | loss 1.7416 | lr 2.02e-06 | 0.472s
+  [eval] step 500 | 'sociology' eval_ppl 11.3202 | test_ppl 10.1476 | test_acc 0.6400 (n=50)
+[INFO] Training completed.
+	Command being timed: "python main.py --method GREATS --selection second_order --model_path meta-llama/Llama-2-7b-hf --data_dir ./real_data/data --subject sociology --seed 42 --n_val 5 --n_test 50 --batch_size 4 --fracinv 2.0 --percentage 0.05 --max_steps 500 --num_train_epochs 1 --eval_interval 100 --logging_steps 50 --model_dtype bfloat16 --device cuda --lora_r 128 --lora_alpha 1 --lora_dropout 0.1 --lora_target_modules q_proj,k_proj,v_proj,o_proj --learning_rate 2e-5 --max_seq_length 256"
+	User time (seconds): 477.06
+	System time (seconds): 52.80
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:37.59
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20870656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 9
+	Minor (reclaiming a frame) page faults: 6129257
+	Voluntary context switches: 40623
+	Involuntary context switches: 303
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

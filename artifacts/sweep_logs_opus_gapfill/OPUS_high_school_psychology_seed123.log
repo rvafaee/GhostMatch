@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'high_school_psychology' validation examples.
+[INFO] total optimizer steps: 200 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] OPUS proxy pool size: 5 (same MMLU dev pool as GREATS)
+[INFO] Starting OPUS SFT for 200 steps (k=4, N=8, validation-directed via MMLU proxy pool -- SGD preconditioner, exact Gram).
+  [eval] step 0 | 'high_school_psychology' eval_ppl 6.3338 | test_ppl 7.2717 | test_acc 0.1800 (n=50)
+step 0/200 | loss 1.7177 | lr 3.33e-06 | 1.497s
+step 40/200 | loss 1.3183 | lr 1.64e-05 | 1.430s
+  [eval] step 40 | 'high_school_psychology' eval_ppl 6.3029 | test_ppl 7.2449 | test_acc 0.1800 (n=50)
+step 80/200 | loss 1.5651 | lr 1.23e-05 | 1.404s
+  [eval] step 80 | 'high_school_psychology' eval_ppl 6.2364 | test_ppl 7.1973 | test_acc 0.1800 (n=50)
+step 120/200 | loss 1.4684 | lr 8.14e-06 | 1.442s
+  [eval] step 120 | 'high_school_psychology' eval_ppl 6.1653 | test_ppl 7.1399 | test_acc 0.1800 (n=50)
+step 160/200 | loss 2.4054 | lr 4.02e-06 | 1.448s
+  [eval] step 160 | 'high_school_psychology' eval_ppl 6.1163 | test_ppl 7.0907 | test_acc 0.1800 (n=50)
+  [eval] step 200 | 'high_school_psychology' eval_ppl 6.0970 | test_ppl 7.0718 | test_acc 0.1800 (n=50)
+[INFO] Training completed.

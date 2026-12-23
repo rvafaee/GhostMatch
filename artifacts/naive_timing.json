@@ -1,0 +1,21 @@
+{
+  "method": "Naive (per-sample backward + explicit Gram)",
+  "model": "microsoft/phi-2",
+  "results": [
+    {
+      "N": 8,
+      "scoring_time_mean": 0.5125826358795166,
+      "scoring_time_std": 0.06034110203979929
+    },
+    {
+      "N": 16,
+      "scoring_time_mean": 0.9449006080627441,
+      "scoring_time_std": 0.0034168865168760676
+    },
+    {
+      "N": 24,
+      "scoring_time_mean": 1.4135233879089355,
+      "scoring_time_std": 0.02720363919767271
+    }
+  ]
+}

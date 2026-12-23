@@ -1,0 +1,47 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9094 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'us_foreign_policy' validation examples.
+[INFO] total optimizer steps: 500 (1136/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.48s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.10it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:01<00:00,  1.00it/s]
+trainable params: 134,217,728 || all params: 6,872,633,344 || trainable%: 1.9529
+[INFO] Starting GREATS SFT for 500 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'us_foreign_policy' eval_ppl 11.4930 | test_ppl 14.2804 | test_acc 0.3800 (n=50)
+step 0/500 | loss 1.4761 | lr 1.33e-06 | 2.970s
+step 50/500 | loss 2.7097 | lr 1.85e-05 | 1.698s
+step 100/500 | loss 1.6194 | lr 1.65e-05 | 0.472s
+  [eval] step 100 | 'us_foreign_policy' eval_ppl 11.3869 | test_ppl 13.5633 | test_acc 0.4000 (n=50)
+step 150/500 | loss 2.0901 | lr 1.44e-05 | 0.443s
+step 200/500 | loss 3.5919 | lr 1.23e-05 | 1.575s
+  [eval] step 200 | 'us_foreign_policy' eval_ppl 9.2490 | test_ppl 10.4191 | test_acc 0.4600 (n=50)
+step 250/500 | loss 4.4862 | lr 1.03e-05 | 0.468s
+step 300/500 | loss 1.6501 | lr 8.21e-06 | 0.444s
+  [eval] step 300 | 'us_foreign_policy' eval_ppl 8.4614 | test_ppl 9.4590 | test_acc 0.5200 (n=50)
+step 350/500 | loss 1.9335 | lr 6.14e-06 | 1.923s
+step 400/500 | loss 1.5996 | lr 4.08e-06 | 0.471s
+  [eval] step 400 | 'us_foreign_policy' eval_ppl 8.4148 | test_ppl 9.3350 | test_acc 0.5000 (n=50)
+step 450/500 | loss 1.2292 | lr 2.02e-06 | 0.471s
+  [eval] step 500 | 'us_foreign_policy' eval_ppl 8.5229 | test_ppl 9.2043 | test_acc 0.5000 (n=50)
+[INFO] Training completed.
+	Command being timed: "python main.py --method GREATS --selection second_order --model_path meta-llama/Llama-2-7b-hf --data_dir ./real_data/data --subject us_foreign_policy --seed 7 --n_val 5 --n_test 50 --batch_size 4 --fracinv 2.0 --percentage 0.05 --max_steps 500 --num_train_epochs 1 --eval_interval 100 --logging_steps 50 --model_dtype bfloat16 --device cuda --lora_r 128 --lora_alpha 1 --lora_dropout 0.1 --lora_target_modules q_proj,k_proj,v_proj,o_proj --learning_rate 2e-5 --max_seq_length 256"
+	User time (seconds): 480.57
+	System time (seconds): 51.75
+	Percent of CPU this job got: 102%
+	Elapsed (wall clock) time (h:mm:ss or m:ss): 8:39.65
+	Average shared text size (kbytes): 0
+	Average unshared data size (kbytes): 0
+	Average stack size (kbytes): 0
+	Average total size (kbytes): 0
+	Maximum resident set size (kbytes): 20868656
+	Average resident set size (kbytes): 0
+	Major (requiring I/O) page faults: 1
+	Minor (reclaiming a frame) page faults: 6336085
+	Voluntary context switches: 41056
+	Involuntary context switches: 541
+	Swaps: 0
+	File system inputs: 0
+	File system outputs: 56
+	Socket messages sent: 0
+	Socket messages received: 0
+	Signals delivered: 0
+	Page size (bytes): 4096
+	Exit status: 0

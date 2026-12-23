@@ -1,0 +1,158 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'sociology' validation examples.
+[INFO] total optimizer steps: 3000 (1463/epoch x 3 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting GhostMatch SFT for 3000 steps (k=4, N=8, validation-free selection).
+  [eval] step 0 | 'sociology' eval_ppl 5.0968 | test_ppl 6.4758 | test_acc 0.1600 (n=50)
+step 0/3000 | loss 1.9395 | lr 2.22e-07 | 1.111s
+  [eval] step 25 | 'sociology' eval_ppl 5.0949 | test_ppl 6.4719 | test_acc 0.1600 (n=50)
+  [eval] step 50 | 'sociology' eval_ppl 5.0907 | test_ppl 6.4603 | test_acc 0.1600 (n=50)
+  [eval] step 75 | 'sociology' eval_ppl 5.0771 | test_ppl 6.4183 | test_acc 0.1600 (n=50)
+step 100/3000 | loss 1.6385 | lr 1.99e-05 | 0.992s
+  [eval] step 100 | 'sociology' eval_ppl 5.0445 | test_ppl 6.2994 | test_acc 0.1600 (n=50)
+  [eval] step 125 | 'sociology' eval_ppl 4.9701 | test_ppl 6.0842 | test_acc 0.1400 (n=50)
+  [eval] step 150 | 'sociology' eval_ppl 4.8995 | test_ppl 5.8736 | test_acc 0.1600 (n=50)
+  [eval] step 175 | 'sociology' eval_ppl 4.8342 | test_ppl 5.6630 | test_acc 0.1600 (n=50)
+step 200/3000 | loss 0.7571 | lr 1.92e-05 | 0.893s
+  [eval] step 200 | 'sociology' eval_ppl 4.8076 | test_ppl 5.5290 | test_acc 0.1400 (n=50)
+  [eval] step 225 | 'sociology' eval_ppl 4.8026 | test_ppl 5.4377 | test_acc 0.1400 (n=50)
+  [eval] step 250 | 'sociology' eval_ppl 4.8248 | test_ppl 5.3949 | test_acc 0.1400 (n=50)
+  [eval] step 275 | 'sociology' eval_ppl 4.8568 | test_ppl 5.3734 | test_acc 0.1400 (n=50)
+step 300/3000 | loss 1.6640 | lr 1.85e-05 | 0.993s
+  [eval] step 300 | 'sociology' eval_ppl 4.8660 | test_ppl 5.3447 | test_acc 0.1400 (n=50)
+  [eval] step 325 | 'sociology' eval_ppl 4.8874 | test_ppl 5.3479 | test_acc 0.1400 (n=50)
+  [eval] step 350 | 'sociology' eval_ppl 4.8824 | test_ppl 5.3307 | test_acc 0.1400 (n=50)
+  [eval] step 375 | 'sociology' eval_ppl 4.9101 | test_ppl 5.3404 | test_acc 0.1400 (n=50)
+step 400/3000 | loss 1.8361 | lr 1.79e-05 | 0.986s
+  [eval] step 400 | 'sociology' eval_ppl 4.9018 | test_ppl 5.3327 | test_acc 0.1400 (n=50)
+  [eval] step 425 | 'sociology' eval_ppl 4.8753 | test_ppl 5.3138 | test_acc 0.1400 (n=50)
+  [eval] step 450 | 'sociology' eval_ppl 4.8924 | test_ppl 5.3334 | test_acc 0.1400 (n=50)
+  [eval] step 475 | 'sociology' eval_ppl 4.8791 | test_ppl 5.3257 | test_acc 0.1600 (n=50)
+step 500/3000 | loss 1.1810 | lr 1.72e-05 | 0.992s
+  [eval] step 500 | 'sociology' eval_ppl 4.8943 | test_ppl 5.3228 | test_acc 0.1600 (n=50)
+  [eval] step 525 | 'sociology' eval_ppl 4.9283 | test_ppl 5.3560 | test_acc 0.1800 (n=50)
+  [eval] step 550 | 'sociology' eval_ppl 4.9993 | test_ppl 5.4126 | test_acc 0.1800 (n=50)
+  [eval] step 575 | 'sociology' eval_ppl 5.0153 | test_ppl 5.4267 | test_acc 0.1800 (n=50)
+step 600/3000 | loss 2.0397 | lr 1.65e-05 | 0.994s
+  [eval] step 600 | 'sociology' eval_ppl 5.0563 | test_ppl 5.4473 | test_acc 0.1800 (n=50)
+  [eval] step 625 | 'sociology' eval_ppl 5.1682 | test_ppl 5.5180 | test_acc 0.1800 (n=50)
+  [eval] step 650 | 'sociology' eval_ppl 5.2566 | test_ppl 5.5705 | test_acc 0.1800 (n=50)
+  [eval] step 675 | 'sociology' eval_ppl 5.2578 | test_ppl 5.5708 | test_acc 0.1800 (n=50)
+step 700/3000 | loss 1.2066 | lr 1.58e-05 | 0.995s
+  [eval] step 700 | 'sociology' eval_ppl 5.2852 | test_ppl 5.5932 | test_acc 0.1800 (n=50)
+  [eval] step 725 | 'sociology' eval_ppl 5.3087 | test_ppl 5.6115 | test_acc 0.2200 (n=50)
+  [eval] step 750 | 'sociology' eval_ppl 5.2892 | test_ppl 5.6005 | test_acc 0.2200 (n=50)
+  [eval] step 775 | 'sociology' eval_ppl 5.3638 | test_ppl 5.6622 | test_acc 0.2200 (n=50)
+step 800/3000 | loss 1.5034 | lr 1.51e-05 | 0.992s
+  [eval] step 800 | 'sociology' eval_ppl 5.3948 | test_ppl 5.6920 | test_acc 0.2200 (n=50)
+  [eval] step 825 | 'sociology' eval_ppl 5.4095 | test_ppl 5.7099 | test_acc 0.2000 (n=50)
+  [eval] step 850 | 'sociology' eval_ppl 5.3798 | test_ppl 5.6920 | test_acc 0.2200 (n=50)
+  [eval] step 875 | 'sociology' eval_ppl 5.3988 | test_ppl 5.7171 | test_acc 0.2200 (n=50)
+step 900/3000 | loss 0.6157 | lr 1.44e-05 | 0.699s
+  [eval] step 900 | 'sociology' eval_ppl 5.4190 | test_ppl 5.7344 | test_acc 0.2000 (n=50)
+  [eval] step 925 | 'sociology' eval_ppl 5.3746 | test_ppl 5.7093 | test_acc 0.2000 (n=50)
+  [eval] step 950 | 'sociology' eval_ppl 5.3507 | test_ppl 5.7015 | test_acc 0.2000 (n=50)
+  [eval] step 975 | 'sociology' eval_ppl 5.2898 | test_ppl 5.6666 | test_acc 0.2000 (n=50)
+step 1000/3000 | loss 2.0273 | lr 1.37e-05 | 0.989s
+  [eval] step 1000 | 'sociology' eval_ppl 5.2886 | test_ppl 5.6690 | test_acc 0.2000 (n=50)
+  [eval] step 1025 | 'sociology' eval_ppl 5.3249 | test_ppl 5.6901 | test_acc 0.2000 (n=50)
+  [eval] step 1050 | 'sociology' eval_ppl 5.3893 | test_ppl 5.7291 | test_acc 0.2000 (n=50)
+  [eval] step 1075 | 'sociology' eval_ppl 5.4339 | test_ppl 5.7473 | test_acc 0.2000 (n=50)
+step 1100/3000 | loss 1.4114 | lr 1.31e-05 | 0.920s
+  [eval] step 1100 | 'sociology' eval_ppl 5.4579 | test_ppl 5.7702 | test_acc 0.2000 (n=50)
+  [eval] step 1125 | 'sociology' eval_ppl 5.4534 | test_ppl 5.7735 | test_acc 0.2000 (n=50)
+  [eval] step 1150 | 'sociology' eval_ppl 5.4521 | test_ppl 5.7723 | test_acc 0.2000 (n=50)
+  [eval] step 1175 | 'sociology' eval_ppl 5.4788 | test_ppl 5.7969 | test_acc 0.2000 (n=50)
+step 1200/3000 | loss 1.3956 | lr 1.24e-05 | 0.490s
+  [eval] step 1200 | 'sociology' eval_ppl 5.4869 | test_ppl 5.8184 | test_acc 0.2000 (n=50)
+  [eval] step 1225 | 'sociology' eval_ppl 5.4733 | test_ppl 5.8072 | test_acc 0.2000 (n=50)
+  [eval] step 1250 | 'sociology' eval_ppl 5.4801 | test_ppl 5.8125 | test_acc 0.2000 (n=50)
+  [eval] step 1275 | 'sociology' eval_ppl 5.4806 | test_ppl 5.8155 | test_acc 0.2000 (n=50)
+step 1300/3000 | loss 0.8231 | lr 1.17e-05 | 1.001s
+  [eval] step 1300 | 'sociology' eval_ppl 5.4931 | test_ppl 5.8298 | test_acc 0.2000 (n=50)
+  [eval] step 1325 | 'sociology' eval_ppl 5.4974 | test_ppl 5.8298 | test_acc 0.1800 (n=50)
+  [eval] step 1350 | 'sociology' eval_ppl 5.5138 | test_ppl 5.8316 | test_acc 0.1800 (n=50)
+  [eval] step 1375 | 'sociology' eval_ppl 5.6083 | test_ppl 5.8856 | test_acc 0.2000 (n=50)
+step 1400/3000 | loss 1.4922 | lr 1.10e-05 | 0.742s
+  [eval] step 1400 | 'sociology' eval_ppl 5.6382 | test_ppl 5.9077 | test_acc 0.2000 (n=50)
+  [eval] step 1425 | 'sociology' eval_ppl 5.6508 | test_ppl 5.9243 | test_acc 0.2000 (n=50)
+  [eval] step 1450 | 'sociology' eval_ppl 5.6133 | test_ppl 5.9170 | test_acc 0.2000 (n=50)
+  [eval] step 1475 | 'sociology' eval_ppl 5.5863 | test_ppl 5.9049 | test_acc 0.2000 (n=50)
+step 1500/3000 | loss 1.1388 | lr 1.03e-05 | 0.985s
+  [eval] step 1500 | 'sociology' eval_ppl 5.5789 | test_ppl 5.9021 | test_acc 0.2000 (n=50)
+  [eval] step 1525 | 'sociology' eval_ppl 5.5593 | test_ppl 5.8935 | test_acc 0.2200 (n=50)
+  [eval] step 1550 | 'sociology' eval_ppl 5.5333 | test_ppl 5.8840 | test_acc 0.2200 (n=50)
+  [eval] step 1575 | 'sociology' eval_ppl 5.5071 | test_ppl 5.8662 | test_acc 0.2200 (n=50)
+step 1600/3000 | loss 1.4601 | lr 9.62e-06 | 0.993s
+  [eval] step 1600 | 'sociology' eval_ppl 5.4936 | test_ppl 5.8571 | test_acc 0.2200 (n=50)
+  [eval] step 1625 | 'sociology' eval_ppl 5.5140 | test_ppl 5.8786 | test_acc 0.2200 (n=50)
+  [eval] step 1650 | 'sociology' eval_ppl 5.5272 | test_ppl 5.8978 | test_acc 0.2200 (n=50)
+  [eval] step 1675 | 'sociology' eval_ppl 5.5296 | test_ppl 5.9035 | test_acc 0.2200 (n=50)
+step 1700/3000 | loss 1.5514 | lr 8.93e-06 | 0.869s
+  [eval] step 1700 | 'sociology' eval_ppl 5.5272 | test_ppl 5.9031 | test_acc 0.2200 (n=50)
+  [eval] step 1725 | 'sociology' eval_ppl 5.5569 | test_ppl 5.9233 | test_acc 0.2200 (n=50)
+  [eval] step 1750 | 'sociology' eval_ppl 5.5540 | test_ppl 5.9213 | test_acc 0.2200 (n=50)
+  [eval] step 1775 | 'sociology' eval_ppl 5.5272 | test_ppl 5.9083 | test_acc 0.2200 (n=50)
+step 1800/3000 | loss 1.0784 | lr 8.24e-06 | 0.987s
+  [eval] step 1800 | 'sociology' eval_ppl 5.5078 | test_ppl 5.9102 | test_acc 0.2200 (n=50)
+  [eval] step 1825 | 'sociology' eval_ppl 5.5107 | test_ppl 5.9113 | test_acc 0.2200 (n=50)
+  [eval] step 1850 | 'sociology' eval_ppl 5.5568 | test_ppl 5.9374 | test_acc 0.2200 (n=50)
+  [eval] step 1875 | 'sociology' eval_ppl 5.5715 | test_ppl 5.9533 | test_acc 0.2200 (n=50)
+step 1900/3000 | loss 1.4980 | lr 7.55e-06 | 0.657s
+  [eval] step 1900 | 'sociology' eval_ppl 5.5941 | test_ppl 5.9710 | test_acc 0.2200 (n=50)
+  [eval] step 1925 | 'sociology' eval_ppl 5.6088 | test_ppl 5.9830 | test_acc 0.2200 (n=50)
+  [eval] step 1950 | 'sociology' eval_ppl 5.6103 | test_ppl 5.9822 | test_acc 0.2200 (n=50)
+  [eval] step 1975 | 'sociology' eval_ppl 5.6176 | test_ppl 5.9867 | test_acc 0.2200 (n=50)
+step 2000/3000 | loss 0.9597 | lr 6.87e-06 | 0.986s
+  [eval] step 2000 | 'sociology' eval_ppl 5.6049 | test_ppl 5.9745 | test_acc 0.2200 (n=50)
+  [eval] step 2025 | 'sociology' eval_ppl 5.6034 | test_ppl 5.9737 | test_acc 0.2200 (n=50)
+  [eval] step 2050 | 'sociology' eval_ppl 5.6410 | test_ppl 5.9988 | test_acc 0.2200 (n=50)
+  [eval] step 2075 | 'sociology' eval_ppl 5.6559 | test_ppl 6.0087 | test_acc 0.2200 (n=50)
+step 2100/3000 | loss 1.4627 | lr 6.18e-06 | 0.993s
+  [eval] step 2100 | 'sociology' eval_ppl 5.6531 | test_ppl 6.0065 | test_acc 0.2200 (n=50)
+  [eval] step 2125 | 'sociology' eval_ppl 5.6796 | test_ppl 6.0228 | test_acc 0.2200 (n=50)
+  [eval] step 2150 | 'sociology' eval_ppl 5.6978 | test_ppl 6.0275 | test_acc 0.2400 (n=50)
+  [eval] step 2175 | 'sociology' eval_ppl 5.7045 | test_ppl 6.0319 | test_acc 0.2400 (n=50)
+step 2200/3000 | loss 1.1201 | lr 5.49e-06 | 0.706s
+  [eval] step 2200 | 'sociology' eval_ppl 5.7007 | test_ppl 6.0315 | test_acc 0.2400 (n=50)
+  [eval] step 2225 | 'sociology' eval_ppl 5.6892 | test_ppl 6.0306 | test_acc 0.2400 (n=50)
+  [eval] step 2250 | 'sociology' eval_ppl 5.6842 | test_ppl 6.0269 | test_acc 0.2400 (n=50)
+  [eval] step 2275 | 'sociology' eval_ppl 5.6951 | test_ppl 6.0364 | test_acc 0.2400 (n=50)
+step 2300/3000 | loss 0.8975 | lr 4.80e-06 | 0.995s
+  [eval] step 2300 | 'sociology' eval_ppl 5.6974 | test_ppl 6.0448 | test_acc 0.2400 (n=50)
+  [eval] step 2325 | 'sociology' eval_ppl 5.7137 | test_ppl 6.0573 | test_acc 0.2400 (n=50)
+  [eval] step 2350 | 'sociology' eval_ppl 5.7212 | test_ppl 6.0684 | test_acc 0.2400 (n=50)
+  [eval] step 2375 | 'sociology' eval_ppl 5.7129 | test_ppl 6.0655 | test_acc 0.2400 (n=50)
+step 2400/3000 | loss 1.2583 | lr 4.12e-06 | 0.996s
+  [eval] step 2400 | 'sociology' eval_ppl 5.7166 | test_ppl 6.0715 | test_acc 0.2400 (n=50)
+  [eval] step 2425 | 'sociology' eval_ppl 5.7214 | test_ppl 6.0736 | test_acc 0.2400 (n=50)
+  [eval] step 2450 | 'sociology' eval_ppl 5.7201 | test_ppl 6.0782 | test_acc 0.2400 (n=50)
+  [eval] step 2475 | 'sociology' eval_ppl 5.7200 | test_ppl 6.0776 | test_acc 0.2400 (n=50)
+step 2500/3000 | loss 1.2792 | lr 3.43e-06 | 0.996s
+  [eval] step 2500 | 'sociology' eval_ppl 5.7151 | test_ppl 6.0781 | test_acc 0.2400 (n=50)
+  [eval] step 2525 | 'sociology' eval_ppl 5.7118 | test_ppl 6.0771 | test_acc 0.2400 (n=50)
+  [eval] step 2550 | 'sociology' eval_ppl 5.7179 | test_ppl 6.0816 | test_acc 0.2400 (n=50)
+  [eval] step 2575 | 'sociology' eval_ppl 5.7250 | test_ppl 6.0828 | test_acc 0.2400 (n=50)
+step 2600/3000 | loss 1.9024 | lr 2.74e-06 | 0.819s
+  [eval] step 2600 | 'sociology' eval_ppl 5.7365 | test_ppl 6.0901 | test_acc 0.2400 (n=50)
+  [eval] step 2625 | 'sociology' eval_ppl 5.7410 | test_ppl 6.0924 | test_acc 0.2400 (n=50)
+  [eval] step 2650 | 'sociology' eval_ppl 5.7464 | test_ppl 6.0914 | test_acc 0.2400 (n=50)
+  [eval] step 2675 | 'sociology' eval_ppl 5.7502 | test_ppl 6.0924 | test_acc 0.2400 (n=50)
+step 2700/3000 | loss 1.1193 | lr 2.05e-06 | 0.997s
+  [eval] step 2700 | 'sociology' eval_ppl 5.7498 | test_ppl 6.0915 | test_acc 0.2400 (n=50)
+  [eval] step 2725 | 'sociology' eval_ppl 5.7493 | test_ppl 6.0903 | test_acc 0.2400 (n=50)
+  [eval] step 2750 | 'sociology' eval_ppl 5.7558 | test_ppl 6.0968 | test_acc 0.2400 (n=50)
+  [eval] step 2775 | 'sociology' eval_ppl 5.7573 | test_ppl 6.0976 | test_acc 0.2400 (n=50)
+step 2800/3000 | loss 1.1472 | lr 1.37e-06 | 0.938s
+  [eval] step 2800 | 'sociology' eval_ppl 5.7540 | test_ppl 6.0968 | test_acc 0.2400 (n=50)
+  [eval] step 2825 | 'sociology' eval_ppl 5.7517 | test_ppl 6.0957 | test_acc 0.2400 (n=50)
+  [eval] step 2850 | 'sociology' eval_ppl 5.7445 | test_ppl 6.0932 | test_acc 0.2400 (n=50)
+  [eval] step 2875 | 'sociology' eval_ppl 5.7444 | test_ppl 6.0942 | test_acc 0.2400 (n=50)
+step 2900/3000 | loss 1.1114 | lr 6.80e-07 | 0.988s
+  [eval] step 2900 | 'sociology' eval_ppl 5.7440 | test_ppl 6.0949 | test_acc 0.2400 (n=50)
+  [eval] step 2925 | 'sociology' eval_ppl 5.7414 | test_ppl 6.0934 | test_acc 0.2400 (n=50)
+  [eval] step 2950 | 'sociology' eval_ppl 5.7397 | test_ppl 6.0925 | test_acc 0.2400 (n=50)
+  [eval] step 2975 | 'sociology' eval_ppl 5.7412 | test_ppl 6.0939 | test_acc 0.2400 (n=50)
+  [eval] step 3000 | 'sociology' eval_ppl 5.7411 | test_ppl 6.0939 | test_acc 0.2400 (n=50)
+[INFO] Training completed.

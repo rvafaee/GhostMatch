@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 2598 Alpaca instruction samples (from 52002 raw, percentage=0.05).
+[INFO] Built 5 SamSum validation examples.
+[INFO] total optimizer steps: 300 (324/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 256.93it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 109,051,904 || all params: 8,139,313,152 || trainable%: 1.3398
+[INFO] Starting Regular SFT for 300 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | SamSum ROUGE-1 0.0072 | ROUGE-2 0.0026 | ROUGE-L 0.0050 (n=50)
+step 0/300 | loss 1.7535 | lr 2.22e-06 | 0.339s
+step 30/300 | loss 1.4197 | lr 1.85e-05 | 0.460s
+step 60/300 | loss 1.2623 | lr 1.64e-05 | 0.481s
+  [eval] step 60 | SamSum ROUGE-1 0.0072 | ROUGE-2 0.0026 | ROUGE-L 0.0050 (n=50)
+step 90/300 | loss 1.2322 | lr 1.44e-05 | 0.359s
+step 120/300 | loss 1.3207 | lr 1.23e-05 | 0.310s
+  [eval] step 120 | SamSum ROUGE-1 0.0280 | ROUGE-2 0.0130 | ROUGE-L 0.0210 (n=50)
+step 150/300 | loss 1.0781 | lr 1.02e-05 | 0.288s
+step 180/300 | loss 1.2456 | lr 8.18e-06 | 0.389s
+  [eval] step 180 | SamSum ROUGE-1 0.0417 | ROUGE-2 0.0111 | ROUGE-L 0.0301 (n=50)
+step 210/300 | loss 1.3111 | lr 6.12e-06 | 0.345s
+step 240/300 | loss 2.0726 | lr 4.05e-06 | 0.361s
+  [eval] step 240 | SamSum ROUGE-1 0.1441 | ROUGE-2 0.0479 | ROUGE-L 0.1091 (n=50)
+step 270/300 | loss 1.4170 | lr 1.99e-06 | 0.317s
+  [eval] step 300 | SamSum ROUGE-1 0.1715 | ROUGE-2 0.0562 | ROUGE-L 0.1306 (n=50)
+[INFO] Training completed.

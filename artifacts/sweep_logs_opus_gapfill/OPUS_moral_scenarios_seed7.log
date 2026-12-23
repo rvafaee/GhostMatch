@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'moral_scenarios' validation examples.
+[INFO] total optimizer steps: 200 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] OPUS proxy pool size: 5 (same MMLU dev pool as GREATS)
+[INFO] Starting OPUS SFT for 200 steps (k=4, N=8, validation-directed via MMLU proxy pool -- SGD preconditioner, exact Gram).
+  [eval] step 0 | 'moral_scenarios' eval_ppl 10.5335 | test_ppl 11.1228 | test_acc 0.2000 (n=50)
+step 0/200 | loss 2.2566 | lr 3.33e-06 | 1.425s
+step 40/200 | loss 1.5434 | lr 1.64e-05 | 1.122s
+  [eval] step 40 | 'moral_scenarios' eval_ppl 10.3548 | test_ppl 10.9334 | test_acc 0.2000 (n=50)
+step 80/200 | loss 1.2678 | lr 1.23e-05 | 1.429s
+  [eval] step 80 | 'moral_scenarios' eval_ppl 9.9795 | test_ppl 10.5348 | test_acc 0.2000 (n=50)
+step 120/200 | loss 1.1804 | lr 8.14e-06 | 1.120s
+  [eval] step 120 | 'moral_scenarios' eval_ppl 9.5980 | test_ppl 10.1270 | test_acc 0.2000 (n=50)
+step 160/200 | loss 1.8434 | lr 4.02e-06 | 1.395s
+  [eval] step 160 | 'moral_scenarios' eval_ppl 9.3549 | test_ppl 9.8656 | test_acc 0.2000 (n=50)
+  [eval] step 200 | 'moral_scenarios' eval_ppl 9.2729 | test_ppl 9.7781 | test_acc 0.2000 (n=50)
+[INFO] Training completed.

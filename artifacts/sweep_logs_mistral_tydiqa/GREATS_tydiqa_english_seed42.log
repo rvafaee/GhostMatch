@@ -1,0 +1,24 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9139 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 TyDiQA (english, dev split) validation examples.
+[INFO] total optimizer steps: 300 (1142/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 134.12it/s]
+trainable params: 109,051,904 || all params: 7,350,784,000 || trainable%: 1.4835
+[INFO] Starting GREATS SFT for 300 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | TyDiQA (english) F1 0.3180 (n=50)
+step 0/300 | loss 1.6268 | lr 2.22e-06 | 0.918s
+step 30/300 | loss 2.2077 | lr 1.85e-05 | 0.858s
+step 60/300 | loss 1.7675 | lr 1.64e-05 | 0.850s
+  [eval] step 60 | TyDiQA (english) F1 0.3986 (n=50)
+step 90/300 | loss 1.1584 | lr 1.44e-05 | 0.671s
+step 120/300 | loss 2.4076 | lr 1.23e-05 | 0.860s
+  [eval] step 120 | TyDiQA (english) F1 0.5487 (n=50)
+step 150/300 | loss 1.5842 | lr 1.02e-05 | 0.746s
+step 180/300 | loss 0.6721 | lr 8.18e-06 | 0.836s
+  [eval] step 180 | TyDiQA (english) F1 0.5808 (n=50)
+step 210/300 | loss 2.3349 | lr 6.12e-06 | 0.819s
+step 240/300 | loss 2.0631 | lr 4.05e-06 | 0.806s
+  [eval] step 240 | TyDiQA (english) F1 0.6385 (n=50)
+step 270/300 | loss 1.6846 | lr 1.99e-06 | 0.859s
+  [eval] step 300 | TyDiQA (english) F1 0.6451 (n=50)
+[INFO] Training completed.

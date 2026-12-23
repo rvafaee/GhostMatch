@@ -1,0 +1,31 @@
+[build-system]
+requires = ["hatchling>=1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "ghostmatch"
+version = "0.1.0"
+description = "Validation-free online batch selection for LLM training via submodular gradient matching"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE", "NOTICE.md", "ghostEngines/LICENSE", "third_party/GhostSuite-LICENSE"]
+requires-python = ">=3.12,<3.13"
+authors = [{name = "Reza Vafaee"}, {name = "Usman A. Khan"}]
+dependencies = ["numpy==2.3.5"]
+
+[project.optional-dependencies]
+training = [
+    "torch==2.11.0",
+    "transformers==4.57.1",
+    "peft==0.19.1",
+    "datasets==4.4.2",
+    "pandas==3.0.3",
+    "jaxtyping==0.3.5",
+    "einops==0.8.1",
+    "tqdm==4.67.1",
+    "rouge-score==0.1.2",
+]
+analysis = ["matplotlib>=3.10,<4"]
+
+[tool.hatch.build.targets.wheel]
+packages = ["ghostEngines"]

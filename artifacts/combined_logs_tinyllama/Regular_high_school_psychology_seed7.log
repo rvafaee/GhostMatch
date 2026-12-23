@@ -1,0 +1,18 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 2353 instruction samples (from 2706 raw, percentage=0.01).
+[INFO] Built 5 MMLU 'high_school_psychology' validation examples.
+[INFO] total optimizer steps: 100 (294/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] Starting Regular SFT for 100 steps (k=4, N=8, n_val=5).
+  [eval] step 0 | 'high_school_psychology' eval_ppl 6.3338 | test_ppl 7.2717 | test_acc 0.1800 (n=50)
+step 0/100 | loss 1.8168 | lr 6.67e-06 | 0.678s
+step 20/100 | loss 1.8620 | lr 1.63e-05 | 0.643s
+  [eval] step 20 | 'high_school_psychology' eval_ppl 6.3164 | test_ppl 7.2571 | test_acc 0.1800 (n=50)
+step 40/100 | loss 1.9026 | lr 1.22e-05 | 0.639s
+  [eval] step 40 | 'high_school_psychology' eval_ppl 6.2971 | test_ppl 7.2377 | test_acc 0.1800 (n=50)
+step 60/100 | loss 2.2936 | lr 8.04e-06 | 0.640s
+  [eval] step 60 | 'high_school_psychology' eval_ppl 6.2754 | test_ppl 7.2162 | test_acc 0.1800 (n=50)
+step 80/100 | loss 1.8938 | lr 3.92e-06 | 0.641s
+  [eval] step 80 | 'high_school_psychology' eval_ppl 6.2609 | test_ppl 7.2036 | test_acc 0.1800 (n=50)
+  [eval] step 100 | 'high_school_psychology' eval_ppl 6.2564 | test_ppl 7.1998 | test_acc 0.1800 (n=50)
+[INFO] Training completed.

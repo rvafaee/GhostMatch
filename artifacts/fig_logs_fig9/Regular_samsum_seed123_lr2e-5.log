@@ -1,0 +1,60 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 2598 Alpaca instruction samples (from 52002 raw, percentage=0.05).
+[INFO] Built 16 SamSum validation examples.
+[INFO] total optimizer steps: 1000 (324/epoch x 4 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:00<00:02,  1.29it/s]Loading checkpoint shards:  50%|█████     | 2/4 [00:01<00:01,  1.18it/s]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:02<00:00,  1.05it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.62it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:02<00:00,  1.39it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+trainable params: 109,051,904 || all params: 8,139,313,152 || trainable%: 1.3398
+[INFO] Starting Regular SFT for 1000 steps (k=4, N=8, n_val=16).
+  [eval] step 0 | SamSum ROUGE-1 0.0045 | ROUGE-2 0.0000 | ROUGE-L 0.0028 (n=50)
+step 0/1000 | loss 1.7535 | lr 6.67e-07 | 0.640s
+  [eval] step 25 | SamSum ROUGE-1 0.0000 | ROUGE-2 0.0000 | ROUGE-L 0.0000 (n=50)
+  [eval] step 50 | SamSum ROUGE-1 0.0045 | ROUGE-2 0.0000 | ROUGE-L 0.0028 (n=50)
+  [eval] step 75 | SamSum ROUGE-1 0.0133 | ROUGE-2 0.0043 | ROUGE-L 0.0099 (n=50)
+step 100/1000 | loss 1.3563 | lr 1.85e-05 | 0.291s
+  [eval] step 100 | SamSum ROUGE-1 0.0248 | ROUGE-2 0.0095 | ROUGE-L 0.0182 (n=50)
+  [eval] step 125 | SamSum ROUGE-1 0.0313 | ROUGE-2 0.0041 | ROUGE-L 0.0193 (n=50)
+  [eval] step 150 | SamSum ROUGE-1 0.1023 | ROUGE-2 0.0246 | ROUGE-L 0.0755 (n=50)
+  [eval] step 175 | SamSum ROUGE-1 0.1790 | ROUGE-2 0.0529 | ROUGE-L 0.1329 (n=50)
+step 200/1000 | loss 1.5586 | lr 1.65e-05 | 0.486s
+  [eval] step 200 | SamSum ROUGE-1 0.2695 | ROUGE-2 0.0798 | ROUGE-L 0.2100 (n=50)
+  [eval] step 225 | SamSum ROUGE-1 0.3051 | ROUGE-2 0.1004 | ROUGE-L 0.2397 (n=50)
+  [eval] step 250 | SamSum ROUGE-1 0.3147 | ROUGE-2 0.1051 | ROUGE-L 0.2515 (n=50)
+  [eval] step 275 | SamSum ROUGE-1 0.3208 | ROUGE-2 0.1120 | ROUGE-L 0.2553 (n=50)
+step 300/1000 | loss 1.0700 | lr 1.44e-05 | 0.331s
+  [eval] step 300 | SamSum ROUGE-1 0.3117 | ROUGE-2 0.1013 | ROUGE-L 0.2443 (n=50)
+  [eval] step 325 | SamSum ROUGE-1 0.3246 | ROUGE-2 0.1134 | ROUGE-L 0.2577 (n=50)
+  [eval] step 350 | SamSum ROUGE-1 0.3183 | ROUGE-2 0.1093 | ROUGE-L 0.2503 (n=50)
+  [eval] step 375 | SamSum ROUGE-1 0.3224 | ROUGE-2 0.1140 | ROUGE-L 0.2547 (n=50)
+step 400/1000 | loss 1.4129 | lr 1.24e-05 | 0.487s
+  [eval] step 400 | SamSum ROUGE-1 0.3325 | ROUGE-2 0.1218 | ROUGE-L 0.2642 (n=50)
+  [eval] step 425 | SamSum ROUGE-1 0.3314 | ROUGE-2 0.1214 | ROUGE-L 0.2632 (n=50)
+  [eval] step 450 | SamSum ROUGE-1 0.3320 | ROUGE-2 0.1216 | ROUGE-L 0.2638 (n=50)
+  [eval] step 475 | SamSum ROUGE-1 0.3309 | ROUGE-2 0.1224 | ROUGE-L 0.2626 (n=50)
+step 500/1000 | loss 1.2981 | lr 1.03e-05 | 0.472s
+  [eval] step 500 | SamSum ROUGE-1 0.3275 | ROUGE-2 0.1237 | ROUGE-L 0.2609 (n=50)
+  [eval] step 525 | SamSum ROUGE-1 0.3334 | ROUGE-2 0.1264 | ROUGE-L 0.2654 (n=50)
+  [eval] step 550 | SamSum ROUGE-1 0.3324 | ROUGE-2 0.1265 | ROUGE-L 0.2647 (n=50)
+  [eval] step 575 | SamSum ROUGE-1 0.3256 | ROUGE-2 0.1238 | ROUGE-L 0.2610 (n=50)
+step 600/1000 | loss 1.3241 | lr 8.23e-06 | 0.363s
+  [eval] step 600 | SamSum ROUGE-1 0.3305 | ROUGE-2 0.1278 | ROUGE-L 0.2666 (n=50)
+  [eval] step 625 | SamSum ROUGE-1 0.3284 | ROUGE-2 0.1264 | ROUGE-L 0.2648 (n=50)
+  [eval] step 650 | SamSum ROUGE-1 0.3210 | ROUGE-2 0.1214 | ROUGE-L 0.2596 (n=50)
+  [eval] step 675 | SamSum ROUGE-1 0.3304 | ROUGE-2 0.1311 | ROUGE-L 0.2677 (n=50)
+step 700/1000 | loss 1.1266 | lr 6.16e-06 | 0.493s
+  [eval] step 700 | SamSum ROUGE-1 0.3197 | ROUGE-2 0.1207 | ROUGE-L 0.2593 (n=50)
+  [eval] step 725 | SamSum ROUGE-1 0.3224 | ROUGE-2 0.1237 | ROUGE-L 0.2610 (n=50)
+  [eval] step 750 | SamSum ROUGE-1 0.3241 | ROUGE-2 0.1220 | ROUGE-L 0.2603 (n=50)
+  [eval] step 775 | SamSum ROUGE-1 0.3274 | ROUGE-2 0.1247 | ROUGE-L 0.2629 (n=50)
+step 800/1000 | loss 1.0785 | lr 4.10e-06 | 0.373s
+  [eval] step 800 | SamSum ROUGE-1 0.3264 | ROUGE-2 0.1207 | ROUGE-L 0.2615 (n=50)
+  [eval] step 825 | SamSum ROUGE-1 0.3263 | ROUGE-2 0.1225 | ROUGE-L 0.2623 (n=50)
+  [eval] step 850 | SamSum ROUGE-1 0.3208 | ROUGE-2 0.1249 | ROUGE-L 0.2603 (n=50)
+  [eval] step 875 | SamSum ROUGE-1 0.3222 | ROUGE-2 0.1199 | ROUGE-L 0.2594 (n=50)
+step 900/1000 | loss 1.5232 | lr 2.04e-06 | 0.459s
+  [eval] step 900 | SamSum ROUGE-1 0.3202 | ROUGE-2 0.1172 | ROUGE-L 0.2571 (n=50)
+  [eval] step 925 | SamSum ROUGE-1 0.3224 | ROUGE-2 0.1157 | ROUGE-L 0.2587 (n=50)
+  [eval] step 950 | SamSum ROUGE-1 0.3245 | ROUGE-2 0.1285 | ROUGE-L 0.2630 (n=50)
+  [eval] step 975 | SamSum ROUGE-1 0.3201 | ROUGE-2 0.1210 | ROUGE-L 0.2582 (n=50)
+  [eval] step 1000 | SamSum ROUGE-1 0.3209 | ROUGE-2 0.1188 | ROUGE-L 0.2586 (n=50)
+[INFO] Training completed.

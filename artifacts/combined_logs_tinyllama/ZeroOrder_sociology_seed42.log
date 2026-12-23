@@ -1,0 +1,24 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'sociology' validation examples.
+[INFO] total optimizer steps: 1000 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] ZeroOrderScorer targeting parameter: base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight, shape (256, 128)
+[INFO] Starting ZeroOrder SFT for 1000 steps (k=4, N=8, validation-free, noisy zeroth-order scoring).
+  [eval] step 0 | 'sociology' eval_ppl 5.0968 | test_ppl 6.4758 | test_acc 0.1600 (n=50)
+step 0/1000 | loss 1.9634 | lr 6.67e-07 | 1.000s
+step 100/1000 | loss 2.1036 | lr 1.85e-05 | 0.590s
+step 200/1000 | loss 2.6398 | lr 1.65e-05 | 0.908s
+  [eval] step 200 | 'sociology' eval_ppl 4.9077 | test_ppl 5.6414 | test_acc 0.1600 (n=50)
+step 300/1000 | loss 1.1711 | lr 1.44e-05 | 0.982s
+step 400/1000 | loss 1.1458 | lr 1.24e-05 | 0.886s
+  [eval] step 400 | 'sociology' eval_ppl 5.0436 | test_ppl 5.4223 | test_acc 0.1400 (n=50)
+step 500/1000 | loss 1.1661 | lr 1.03e-05 | 0.979s
+step 600/1000 | loss 1.5663 | lr 8.23e-06 | 0.861s
+  [eval] step 600 | 'sociology' eval_ppl 5.0993 | test_ppl 5.4238 | test_acc 0.1600 (n=50)
+step 700/1000 | loss 1.0461 | lr 6.16e-06 | 0.845s
+step 800/1000 | loss 0.5291 | lr 4.10e-06 | 0.900s
+  [eval] step 800 | 'sociology' eval_ppl 5.1743 | test_ppl 5.4688 | test_acc 0.1800 (n=50)
+step 900/1000 | loss 1.4550 | lr 2.04e-06 | 0.803s
+  [eval] step 1000 | 'sociology' eval_ppl 5.1959 | test_ppl 5.4786 | test_acc 0.1800 (n=50)
+[INFO] Training completed.

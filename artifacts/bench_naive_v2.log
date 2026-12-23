@@ -1,0 +1,17 @@
+
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]
+Loading checkpoint shards:  50%|█████     | 1/2 [00:03<00:03,  3.77s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  1.80s/it]
+Loading checkpoint shards: 100%|██████████| 2/2 [00:04<00:00,  2.09s/it]
+[N=   8] naive full-gradient scoring 495.82ms (+/-60.69) | peak mem 11112.4 MB
+[N=  16] naive full-gradient scoring 926.50ms (+/-0.47) | peak mem 16232.4 MB
+[N=  24] naive full-gradient scoring 1388.19ms (+/-0.57) | peak mem 21352.5 MB
+[N=  32] naive full-gradient scoring 1867.83ms (+/-36.09) | peak mem 26472.5 MB
+[N=  48] naive full-gradient scoring 2866.76ms (+/-111.47) | peak mem 36712.6 MB
+Traceback (most recent call last):
+  File "<SFT_DIR>/bench_naive_v2.py", line 91, in <module>
+    main()
+  File "<SFT_DIR>/bench_naive_v2.py", line 63, in main
+    grads = torch.stack([
+            ^^^^^^^^^^^^^
+torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 20.00 GiB. GPU 0 has a total capacity of 47.37 GiB of which 8.12 GiB is free. Including non-PyTorch memory, this process has 39.25 GiB memory in use. Of the allocated memory 25.85 GiB is allocated by PyTorch, and 12.89 GiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)

@@ -1,0 +1,25 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 9139 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] OPUS proxy pool: 5 TyDiQA (english) examples
+[INFO] total optimizer steps: 300 (1142/epoch x 1 epochs, consume=8)
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 2/2 [00:00<00:00, 143.71it/s]
+trainable params: 109,051,904 || all params: 7,350,784,000 || trainable%: 1.4835
+[INFO] OPUS proxy pool size: 5 (same MMLU dev pool as GREATS)
+[INFO] Starting OPUS SFT for 300 steps (k=4, N=8, validation-directed via MMLU proxy pool -- SGD preconditioner, exact Gram).
+  [eval] step 0 | TyDiQA (english) F1 0.3180 (n=50)
+step 0/300 | loss 1.7537 | lr 2.22e-06 | 1.586s
+step 30/300 | loss 1.0467 | lr 1.85e-05 | 1.569s
+step 60/300 | loss 1.3232 | lr 1.64e-05 | 1.566s
+  [eval] step 60 | TyDiQA (english) F1 0.3440 (n=50)
+step 90/300 | loss 1.3008 | lr 1.44e-05 | 1.577s
+step 120/300 | loss 0.9922 | lr 1.23e-05 | 1.602s
+  [eval] step 120 | TyDiQA (english) F1 0.4171 (n=50)
+step 150/300 | loss 1.7065 | lr 1.02e-05 | 1.593s
+step 180/300 | loss 1.4844 | lr 8.18e-06 | 1.486s
+  [eval] step 180 | TyDiQA (english) F1 0.5165 (n=50)
+step 210/300 | loss 0.9336 | lr 6.12e-06 | 1.572s
+step 240/300 | loss 1.2654 | lr 4.05e-06 | 1.608s
+  [eval] step 240 | TyDiQA (english) F1 0.5579 (n=50)
+step 270/300 | loss 2.0886 | lr 1.99e-06 | 1.479s
+  [eval] step 300 | TyDiQA (english) F1 0.5745 (n=50)
+[INFO] Training completed.

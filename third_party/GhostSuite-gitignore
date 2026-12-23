@@ -1,0 +1,20 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+Results/
+Demo/
+llava_dataloader.py
+Plots/
+results/
+README_TODO.md
+core*
+outputs/
+.venv/
+.uv_smoke_test.log
+# Ignore stray init.sh (e.g. examples/torchtitan/init.sh) but track the root one.
+init.sh
+!/init.sh
+# GREATS example experiments: keep the figures/launchers/plots, not raw Slurm run logs.
+examples/greats/*/experiments/logs/

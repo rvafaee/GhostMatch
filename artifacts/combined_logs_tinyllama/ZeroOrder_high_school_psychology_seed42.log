@@ -1,0 +1,19 @@
+`torch_dtype` is deprecated! Use `dtype` instead!
+[INFO] Loaded 11711 instruction samples (from 13533 raw, percentage=0.05).
+[INFO] Built 5 MMLU 'high_school_psychology' validation examples.
+[INFO] total optimizer steps: 200 (1463/epoch x 1 epochs, consume=8)
+trainable params: 36,044,800 || all params: 1,136,093,184 || trainable%: 3.1727
+[INFO] ZeroOrderScorer targeting parameter: base_model.model.model.layers.21.self_attn.v_proj.lora_B.default.weight, shape (256, 128)
+[INFO] Starting ZeroOrder SFT for 200 steps (k=4, N=8, validation-free, noisy zeroth-order scoring).
+  [eval] step 0 | 'high_school_psychology' eval_ppl 6.3338 | test_ppl 7.2717 | test_acc 0.1800 (n=50)
+step 0/200 | loss 1.9634 | lr 3.33e-06 | 1.012s
+step 40/200 | loss 1.6650 | lr 1.64e-05 | 0.971s
+  [eval] step 40 | 'high_school_psychology' eval_ppl 6.3093 | test_ppl 7.2581 | test_acc 0.1800 (n=50)
+step 80/200 | loss 2.1219 | lr 1.23e-05 | 0.978s
+  [eval] step 80 | 'high_school_psychology' eval_ppl 6.2467 | test_ppl 7.2206 | test_acc 0.1800 (n=50)
+step 120/200 | loss 1.3720 | lr 8.14e-06 | 0.663s
+  [eval] step 120 | 'high_school_psychology' eval_ppl 6.1576 | test_ppl 7.1564 | test_acc 0.1800 (n=50)
+step 160/200 | loss 1.9674 | lr 4.02e-06 | 0.882s
+  [eval] step 160 | 'high_school_psychology' eval_ppl 6.1130 | test_ppl 7.1284 | test_acc 0.1800 (n=50)
+  [eval] step 200 | 'high_school_psychology' eval_ppl 6.0966 | test_ppl 7.1189 | test_acc 0.1800 (n=50)
+[INFO] Training completed.
